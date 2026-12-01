@@ -98,7 +98,6 @@
   {
    "id": "kto_chto_delaet",
    "title": "Кто? Что делает?",
-   "set": "sentences",
    "task": "Кто? Что делает?",
    "order_control": true,
    "blocks": [
@@ -107,27 +106,27 @@
      "items": [
       {
        "name": "Мальчик",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b00_931bf2f1.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b00_16a39630.webp"
       },
       {
        "name": "Девочка",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b01_82e062ee.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b01_97e39bb7.webp"
       },
       {
        "name": "Дядя",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b02_d950ccfd.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b02_aa3ec4e6.webp"
       },
       {
        "name": "Тётя",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b03_1e7ffb7a.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b03_c4b01134.webp"
       },
       {
        "name": "Дедушка",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b04_49133d97.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b04_7426f4bb.webp"
       },
       {
        "name": "Бабушка",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b05_5d3b8a7b.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b05_5140c5ec.webp"
       }
      ]
     },
@@ -136,47 +135,47 @@
      "items": [
       {
        "name": "ест",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b10_0af9e2fa.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b10_07bb94dc.webp"
       },
       {
        "name": "пьёт",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b11_f06bfd6c.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b11_b549e307.webp"
       },
       {
        "name": "идёт",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b12_0d59e14f.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b12_ce1c6e8e.webp"
       },
       {
        "name": "бежит",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b13_43a2ff54.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b13_cb8c0c77.webp"
       },
       {
        "name": "летит",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b14_4afa7b95.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b14_2e3999e9.webp"
       },
       {
        "name": "сидит",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b15_74ada28a.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b15_17d63e9d.webp"
       },
       {
        "name": "спит",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b16_04d00fa5.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b16_8223b3af.webp"
       },
       {
        "name": "едет",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b17_1fb7fa46.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b17_b91c798a.webp"
       },
       {
        "name": "поёт",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b18_323898e6.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b18_f1fbbb6c.webp"
       },
       {
        "name": "моет",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b19_6b0bb1b3.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b19_478f6bc5.webp"
       },
       {
        "name": "играет",
-       "img": "assets/pack/rasskazy/kto_chto_delaet_b110_446ba271.webp"
+       "img": "assets/pack/rasskazy/kto_chto_delaet_b110_f6bd3f7e.webp"
       }
      ]
     }
@@ -207,7 +206,7 @@
        "index": 1
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_6e104907f1697230.webp",
+     "media": "assets/pack/rasskazy/bonus_ce9ff3131c88c5a0.webp",
      "isVideo": false
     },
     {
@@ -221,7 +220,7 @@
        "index": 2
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_7b723dcfdbd19400.webp",
+     "media": "assets/pack/rasskazy/bonus_f912f15edbdf41b7.webp",
      "isVideo": false
     },
     {
@@ -235,7 +234,7 @@
        "index": 3
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_60536db56bc7ee86.webp",
+     "media": "assets/pack/rasskazy/bonus_ee3d34cbf70b907d.webp",
      "isVideo": false
     },
     {
@@ -263,7 +262,7 @@
        "index": 5
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_c0a220edee82dd03.webp",
+     "media": "assets/pack/rasskazy/bonus_aeb2bbc2e60214d8.webp",
      "isVideo": false
     },
     {
@@ -277,7 +276,7 @@
        "index": 7
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_fac11f92406af984.webp",
+     "media": "assets/pack/rasskazy/bonus_dfa039f14f0f08a2.webp",
      "isVideo": false
     },
     {
@@ -291,7 +290,7 @@
        "index": 8
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_76638209ab58293a.webp",
+     "media": "assets/pack/rasskazy/bonus_301f03757c671da7.webp",
      "isVideo": false
     },
     {
@@ -305,7 +304,21 @@
        "index": 9
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_95cac71f8de85d82.webp",
+     "media": "assets/pack/rasskazy/bonus_41edaca13dd2c850.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 0
+      },
+      {
+       "block": 1,
+       "index": 6
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_85bacc215215167a.webp",
      "isVideo": false
     },
     {
@@ -319,7 +332,7 @@
        "index": 0
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_4bdfc0398e47bfce.webp",
+     "media": "assets/pack/rasskazy/bonus_d7de63d09ff6aef2.webp",
      "isVideo": false
     },
     {
@@ -333,7 +346,7 @@
        "index": 1
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_022795347d202eea.webp",
+     "media": "assets/pack/rasskazy/bonus_9eebd163d058a1d5.webp",
      "isVideo": false
     },
     {
@@ -347,7 +360,7 @@
        "index": 2
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_199dc4031db7f9dd.webp",
+     "media": "assets/pack/rasskazy/bonus_e0efe5118dcf6bc4.webp",
      "isVideo": false
     },
     {
@@ -361,7 +374,7 @@
        "index": 3
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_f34edb09bf01b9d2.webp",
+     "media": "assets/pack/rasskazy/bonus_0ac562f5be7f3d8d.webp",
      "isVideo": false
     },
     {
@@ -389,7 +402,7 @@
        "index": 5
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_cbcc629acafb9202.webp",
+     "media": "assets/pack/rasskazy/bonus_ece9bece7e80645b.webp",
      "isVideo": false
     },
     {
@@ -403,7 +416,21 @@
        "index": 7
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_7e7b068f2efaa38e.webp",
+     "media": "assets/pack/rasskazy/bonus_a31e1b90fb733230.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 1
+      },
+      {
+       "block": 1,
+       "index": 6
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_ecb5a46faccb2542.webp",
      "isVideo": false
     },
     {
@@ -417,7 +444,7 @@
        "index": 8
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_1b079d900d08aae5.webp",
+     "media": "assets/pack/rasskazy/bonus_822e71f256afd8b8.webp",
      "isVideo": false
     },
     {
@@ -431,7 +458,7 @@
        "index": 9
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_412388a56b497f79.webp",
+     "media": "assets/pack/rasskazy/bonus_bf081e1649cd498c.webp",
      "isVideo": false
     },
     {
@@ -445,7 +472,7 @@
        "index": 0
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_3c1e3f8c5bc9c889.webp",
+     "media": "assets/pack/rasskazy/bonus_2f2f6f9b0040e9b0.webp",
      "isVideo": false
     },
     {
@@ -459,7 +486,7 @@
        "index": 1
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_fb1395b8cd273a6c.webp",
+     "media": "assets/pack/rasskazy/bonus_205d357b00e98388.webp",
      "isVideo": false
     },
     {
@@ -473,7 +500,7 @@
        "index": 8
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_0fb1953ce6b08869.webp",
+     "media": "assets/pack/rasskazy/bonus_fab268d82a90051a.webp",
      "isVideo": false
     },
     {
@@ -487,7 +514,21 @@
        "index": 9
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_7c8935b015573d0f.webp",
+     "media": "assets/pack/rasskazy/bonus_0429f424487e46fd.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 2
+      },
+      {
+       "block": 1,
+       "index": 6
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_af4432fb7c17bb63.webp",
      "isVideo": false
     },
     {
@@ -501,7 +542,7 @@
        "index": 0
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_f260fa68328f4b15.webp",
+     "media": "assets/pack/rasskazy/bonus_fb06afcc968da2d3.webp",
      "isVideo": false
     },
     {
@@ -515,7 +556,7 @@
        "index": 1
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_5d3da04ec7b1fea2.webp",
+     "media": "assets/pack/rasskazy/bonus_0daa522e2280305f.webp",
      "isVideo": false
     },
     {
@@ -529,7 +570,7 @@
        "index": 2
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_a44c379eb0d73c48.webp",
+     "media": "assets/pack/rasskazy/bonus_72f4e63c89b7cd6f.webp",
      "isVideo": false
     },
     {
@@ -543,7 +584,7 @@
        "index": 3
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_737850f521dfc367.webp",
+     "media": "assets/pack/rasskazy/bonus_5b8bbd21f2a1f26c.webp",
      "isVideo": false
     },
     {
@@ -571,7 +612,7 @@
        "index": 5
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_3cebb01492997bd3.webp",
+     "media": "assets/pack/rasskazy/bonus_ba51269a36155777.webp",
      "isVideo": false
     },
     {
@@ -585,7 +626,7 @@
        "index": 7
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_712e590920912bac.webp",
+     "media": "assets/pack/rasskazy/bonus_dded4abb9d170f22.webp",
      "isVideo": false
     },
     {
@@ -599,7 +640,7 @@
        "index": 8
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_41627de14ad6b272.webp",
+     "media": "assets/pack/rasskazy/bonus_ec2f60ff8fe6eb08.webp",
      "isVideo": false
     },
     {
@@ -613,7 +654,105 @@
        "index": 9
       }
      ],
-     "media": "assets/pack/rasskazy/bonus_e2d80460aafcbcdd.webp",
+     "media": "assets/pack/rasskazy/bonus_ae9365fa4303c5b4.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 3
+      },
+      {
+       "block": 1,
+       "index": 6
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_1cb4ff8bc4eff524.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 0
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_23c063dcc982ac05.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 1
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_2a77dcb3571b9d64.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 8
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_82a756d6c8033b51.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 2
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_1fd9dabb6dfdc9df.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 6
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_a2ec3781f1d1cca1.webp",
+     "isVideo": false
+    },
+    {
+     "key": [
+      {
+       "block": 0,
+       "index": 4
+      },
+      {
+       "block": 1,
+       "index": 3
+      }
+     ],
+     "media": "assets/pack/rasskazy/bonus_4107f69408e6d133.webp",
      "isVideo": false
     }
    ]

@@ -293,6 +293,461 @@
     "Кто лакает?": "et_8b271a2f91",
     "Кто пьёт?": "et_55ace6aebe"
    }
+  },
+  {
+   "id": "dikie_zhivotnye_pokazhi_gde",
+   "title": "Дикие животные · Покажи где",
+   "kind": "show",
+   "items": [
+    {
+     "name": "жираф",
+     "img": "assets/pack/vocab/giraffe.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "зебра",
+     "img": "assets/pack/vocab/zebra.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "коала",
+     "img": "assets/pack/vocab/koala.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "крыса",
+     "img": "assets/pack/vocab/rat.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "олень",
+     "img": "assets/pack/vocab/deer.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "панда",
+     "img": "assets/pack/vocab/panda.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "гепард",
+     "img": "assets/pack/vocab/cheetah.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "бегемот",
+     "img": "assets/pack/vocab/hippopotamus.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "верблюд",
+     "img": "assets/pack/vocab/camel.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "горилла",
+     "img": "assets/pack/vocab/gorilla.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "кенгуру",
+     "img": "assets/pack/vocab/kangaroo.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "носорог",
+     "img": "assets/pack/vocab/rhinoceros.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "антилопа",
+     "img": "assets/pack/vocab/antelope.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "муравьед",
+     "img": "assets/pack/vocab/ant_eater.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "жаба",
+     "img": "assets/pack/vocab/toad.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "змея",
+     "img": "assets/pack/vocab/snake.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "крокодил",
+     "img": "assets/pack/vocab/crocodile.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "морж",
+     "img": "assets/pack/vocab/walrus.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "тюлень",
+     "img": "assets/pack/vocab/seal.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "дельфин",
+     "img": "assets/pack/vocab/dolphin.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "мышь",
+     "img": "assets/pack/vocab/mouse.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "медведь",
+     "img": "assets/pack/vocab/bear.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "волк",
+     "img": "assets/pack/vocab/wolf.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "лиса",
+     "img": "assets/pack/vocab/fox.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "белка",
+     "img": "assets/pack/vocab/squirrel.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "ёжик",
+     "img": "assets/pack/vocab/hedgehog.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "лев",
+     "img": "assets/pack/vocab/lion.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "слон",
+     "img": "assets/pack/vocab/elephant.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "обезьяна",
+     "img": "assets/pack/vocab/monkey.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "тигр",
+     "img": "assets/pack/vocab/tiger.webp",
+     "wild": false,
+     "tags": []
+    },
+    {
+     "name": "лягушка",
+     "img": "assets/pack/vocab/frog.webp",
+     "wild": false,
+     "tags": []
+    }
+   ],
+   "template": "Покажи, где {слово}",
+   "questions": [],
+   "audio": {
+    "Покажи, где жираф": "et_06ff7f4b9d",
+    "Покажи, где зебра": "et_00057c5fcf",
+    "Покажи, где коала": "et_81f53f8f94",
+    "Покажи, где крыса": "et_c741bf9d4c",
+    "Покажи, где олень": "et_bd7ea4410a",
+    "Покажи, где панда": "et_64ad8fe574",
+    "Покажи, где гепард": "et_7fad1b2693",
+    "Покажи, где бегемот": "et_5f7c12a39e",
+    "Покажи, где верблюд": "et_fb2ff2574f",
+    "Покажи, где горилла": "et_a0f591f4ec",
+    "Покажи, где кенгуру": "et_cd1022c4ca",
+    "Покажи, где носорог": "et_788b2c038f",
+    "Покажи, где антилопа": "et_4ab9717ad9",
+    "Покажи, где муравьед": "et_1eea1526e8",
+    "Покажи, где жаба": "et_ccc3d75251",
+    "Покажи, где змея": "et_fbeba2d9e9",
+    "Покажи, где крокодил": "et_0ed487ab6e",
+    "Покажи, где морж": "et_4f366fefa4",
+    "Покажи, где тюлень": "et_bc57fc7220",
+    "Покажи, где дельфин": "et_61b5a99204",
+    "Покажи, где мышь": "et_99bf58accb",
+    "Покажи, где медведь": "et_92098b3b80",
+    "Покажи, где волк": "et_208e3e5e5d",
+    "Покажи, где лиса": "et_ef14645300",
+    "Покажи, где белка": "et_f691ff2bcb",
+    "Покажи, где ёжик": "et_ce63438f80",
+    "Покажи, где лев": "et_248c4f90df",
+    "Покажи, где слон": "et_39c8bc3285",
+    "Покажи, где обезьяна": "et_57ce9d5811",
+    "Покажи, где тигр": "et_93c7b49865",
+    "Покажи, где лягушка": "et_4bac25abb1"
+   }
+  },
+  {
+   "id": "kto_zdes_lishniy_pochemu_dikie_zhivotnye",
+   "title": "Кто здесь лишний? Почему? Дикие животные",
+   "kind": "odd",
+   "items": [
+    {
+     "name": "кошка",
+     "img": "assets/pack/vocab/cat.webp",
+     "wild": true,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "собака",
+     "img": "assets/pack/vocab/dog.webp",
+     "wild": true,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "корова",
+     "img": "assets/pack/vocab/cow.webp",
+     "wild": true,
+     "tags": [
+      "рога",
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "лошадь",
+     "img": "assets/pack/vocab/horse.webp",
+     "wild": true,
+     "tags": [
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "коза",
+     "img": "assets/pack/vocab/goat.webp",
+     "wild": true,
+     "tags": [
+      "рога",
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "овца",
+     "img": "assets/pack/vocab/sheep.webp",
+     "wild": true,
+     "tags": [
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "свинья",
+     "img": "assets/pack/vocab/pig.webp",
+     "wild": true,
+     "tags": [
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "кролик",
+     "img": "assets/pack/vocab/rabbit.webp",
+     "wild": true,
+     "tags": [
+      "лапы",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "волк",
+     "img": "assets/pack/vocab/wolf.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "лиса",
+     "img": "assets/pack/vocab/fox.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "медведь",
+     "img": "assets/pack/vocab/bear.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "олень",
+     "img": "assets/pack/vocab/deer.webp",
+     "wild": false,
+     "tags": [
+      "рога",
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "ёж",
+     "img": "assets/pack/vocab/hedgehog.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "белка",
+     "img": "assets/pack/vocab/squirrel.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "тигр",
+     "img": "assets/pack/vocab/tiger.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "лев",
+     "img": "assets/pack/vocab/lion.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "лакает"
+     ]
+    },
+    {
+     "name": "слон",
+     "img": "assets/pack/vocab/elephant.webp",
+     "wild": false,
+     "tags": [
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "жираф",
+     "img": "assets/pack/vocab/giraffe.webp",
+     "wild": false,
+     "tags": [
+      "ноги",
+      "пьёт"
+     ]
+    },
+    {
+     "name": "обезьяна",
+     "img": "assets/pack/vocab/monkey.webp",
+     "wild": false,
+     "tags": [
+      "лапы",
+      "пьёт"
+     ]
+    }
+   ],
+   "template": "",
+   "questions": [
+    {
+     "text": "Кто здесь лишний?",
+     "odd": true
+    },
+    {
+     "text": "Кто с рогами?",
+     "tag": "рога",
+     "has": true
+    },
+    {
+     "text": "Кто без рогов?",
+     "tag": "рога",
+     "has": false
+    },
+    {
+     "text": "У кого ноги?",
+     "tag": "ноги",
+     "has": true
+    },
+    {
+     "text": "У кого лапы?",
+     "tag": "лапы",
+     "has": true
+    },
+    {
+     "text": "Кто лакает?",
+     "tag": "лакает",
+     "has": true
+    },
+    {
+     "text": "Кто пьёт?",
+     "tag": "пьёт",
+     "has": true
+    }
+   ],
+   "audio": {
+    "Кто здесь лишний?": "et_7fdf8e7a5b",
+    "Кто с рогами?": "et_ce8a5a8adb",
+    "Кто без рогов?": "et_0a813f463e",
+    "У кого ноги?": "et_71c9b33a1f",
+    "У кого лапы?": "et_57857400c4",
+    "Кто лакает?": "et_8b271a2f91",
+    "Кто пьёт?": "et_55ace6aebe"
+   }
   }
  ],
  "feedback": {

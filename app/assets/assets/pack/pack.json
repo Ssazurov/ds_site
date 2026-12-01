@@ -80,13 +80,22 @@
    "order": 8
   },
   {
+   "id": "furniture",
+   "title": {
+    "ru": "Мебель"
+   },
+   "age_min": 24,
+   "age_max": 84,
+   "order": 9
+  },
+  {
    "id": "transport",
    "title": {
     "ru": "Транспорт"
    },
    "age_min": 24,
    "age_max": 108,
-   "order": 9
+   "order": 10
   },
   {
    "id": "tableware",
@@ -95,7 +104,7 @@
    },
    "age_min": 24,
    "age_max": 96,
-   "order": 10
+   "order": 11
   },
   {
    "id": "feelings",
@@ -104,15 +113,6 @@
    },
    "age_min": 12,
    "age_max": 72,
-   "order": 11
-  },
-  {
-   "id": "furniture",
-   "title": {
-    "ru": "Мебель"
-   },
-   "age_min": 24,
-   "age_max": 84,
    "order": 12
   },
   {
@@ -2673,6 +2673,20 @@
    "prio": 2
   },
   {
+   "id": "crib",
+   "section": "furniture",
+   "order": 9,
+   "image": "images/crib.webp",
+   "text": {
+    "ru": "кроватка"
+   },
+   "audio": {
+    "ru": "audio/ru/crib.mp3"
+   },
+   "pos": "n",
+   "prio": 2
+  },
+  {
    "id": "crocodile",
    "section": "animals",
    "order": 9,
@@ -2885,7 +2899,7 @@
   {
    "id": "dining_table",
    "section": "furniture",
-   "order": 9,
+   "order": 10,
    "image": "images/dining_table.webp",
    "text": {
     "ru": "обеденный стол"
@@ -2997,7 +3011,7 @@
   {
    "id": "draining_board",
    "section": "furniture",
-   "order": 10,
+   "order": 11,
    "image": "images/draining_board.webp",
    "text": {
     "ru": "мойка"
@@ -3011,7 +3025,7 @@
   {
    "id": "dresser",
    "section": "furniture",
-   "order": 11,
+   "order": 12,
    "image": "images/dresser.webp",
    "text": {
     "ru": "комод"
@@ -3389,7 +3403,7 @@
   {
    "id": "furniture",
    "section": "furniture",
-   "order": 12,
+   "order": 13,
    "image": "images/furniture.webp",
    "text": {
     "ru": "мебель"
@@ -5153,7 +5167,7 @@
   {
    "id": "rocking_chair",
    "section": "furniture",
-   "order": 13,
+   "order": 14,
    "image": "images/rocking_chair.webp",
    "text": {
     "ru": "кресло-качалка"
@@ -5517,7 +5531,7 @@
   {
    "id": "single_bed",
    "section": "furniture",
-   "order": 14,
+   "order": 15,
    "image": "images/single_bed.webp",
    "text": {
     "ru": "односпальная кровать"

@@ -1,16 +1,17 @@
 {
  "sets": [
   {
+   "id": "veselyy_grustnyy",
    "title": "Радостный – Грустный",
    "template": "Выбери, где «{эмоция}» человек",
    "pair": [
     {
      "name": "радостный",
-     "img": "assets/pack/emotions/veselyy_grustnyy_0_e1dbbae4.webp"
+     "img": "assets/pack/emotions/veselyy_grustnyy_0_e6494a91.webp"
     },
     {
      "name": "грустный",
-     "img": "assets/pack/emotions/veselyy_grustnyy_1_316da062.webp"
+     "img": "assets/pack/emotions/veselyy_grustnyy_1_269759b8.webp"
     }
    ],
    "audio": {
@@ -19,16 +20,17 @@
    }
   },
   {
+   "id": "udivlennyy_ispugannyy",
    "title": "Удивленный – Испуганный",
    "template": "Выбери, где «{эмоция}» человек",
    "pair": [
     {
      "name": "удивленный",
-     "img": "assets/pack/emotions/udivlennyy_ispugannyy_0_3d0dbc8e.webp"
+     "img": "assets/pack/emotions/udivlennyy_ispugannyy_0_769dbfd4.webp"
     },
     {
      "name": "испуганный",
-     "img": "assets/pack/emotions/udivlennyy_ispugannyy_1_c67bae22.webp"
+     "img": "assets/pack/emotions/udivlennyy_ispugannyy_1_687af928.webp"
     }
    ],
    "audio": {
@@ -37,16 +39,17 @@
    }
   },
   {
+   "id": "veselyy_serdityy",
    "title": "Веселый – Сердитый",
    "template": "Выбери, где «{эмоция}» человек",
    "pair": [
     {
      "name": "веселый",
-     "img": "assets/pack/emotions/veselyy_serdityy_0_32a8a1ac.webp"
+     "img": "assets/pack/emotions/veselyy_serdityy_0_6864fc21.webp"
     },
     {
      "name": "сердитый",
-     "img": "assets/pack/emotions/veselyy_serdityy_1_c785d8de.webp"
+     "img": "assets/pack/emotions/veselyy_serdityy_1_014fb0e5.webp"
     }
    ],
    "audio": {
@@ -55,16 +58,17 @@
    }
   },
   {
+   "id": "grustnyy_serdityy",
    "title": "Грустный – Сердитый",
    "template": "Выбери, где «{эмоция}» человек",
    "pair": [
     {
      "name": "грустный",
-     "img": "assets/pack/emotions/grustnyy_serdityy_0_316da062.webp"
+     "img": "assets/pack/emotions/veselyy_grustnyy_1_269759b8.webp"
     },
     {
      "name": "сердитый",
-     "img": "assets/pack/emotions/grustnyy_serdityy_1_c785d8de.webp"
+     "img": "assets/pack/emotions/veselyy_serdityy_1_014fb0e5.webp"
     }
    ],
    "audio": {
@@ -73,16 +77,17 @@
    }
   },
   {
+   "id": "ustavshiy_veselyy",
    "title": "Уставший – Веселый",
    "template": "Выбери, где «{эмоция}» человек",
    "pair": [
     {
      "name": "уставший",
-     "img": "assets/pack/emotions/ustavshiy_veselyy_0_235e8716.webp"
+     "img": "assets/pack/emotions/ustavshiy_veselyy_0_8b25d093.webp"
     },
     {
      "name": "веселый",
-     "img": "assets/pack/emotions/ustavshiy_veselyy_1_32a8a1ac.webp"
+     "img": "assets/pack/emotions/veselyy_serdityy_0_6864fc21.webp"
     }
    ],
    "audio": {
