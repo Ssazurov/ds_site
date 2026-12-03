@@ -1,0 +1,9 @@
+@media (max-width: 640px) { .chat-shell { width: min(100% - 28px, 1080px); padding-top: 18px; } .query-row { flex-direction: column; } .query-row button { align-self: stretch; } .response-mode { align-items: flex-start; flex-wrap: wrap; } .response-mode legend { width: 100%; } .source-grid { grid-template-columns: 1fr; } }
+.scope-toggle { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 1rem; border: 1px solid var(--accent); border-radius: 999px; background: var(--acbg); color: var(--accent-dark); padding: 8px 14px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.scope-toggle:hover { background: var(--acbg); }
+a[href], button, summary, select, label[for], input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="button"], [role="button"], [role="tab"], [role="menuitem"], [role="option"], [onclick] { cursor: pointer; }
+button:disabled, [aria-disabled="true"], select:disabled { cursor: not-allowed; }
+@media (prefers-color-scheme: dark) { :root { --background: #121417; --foreground: #e8e6e1; --ink-muted: #9aa0a6; --line: #2d3137; --accent: #7fb0e6; --accent-dark: #9cc4ee; --card: #1d2024; --acbg: #222c38; --on-accent: #10161d; --sh: 0 1px 2px rgba(0,0,0,.4), 0 6px 16px rgba(0,0,0,.35); --sh2: 0 2px 4px rgba(0,0,0,.5), 0 14px 28px rgba(0,0,0,.5); } .error { background: #3a1f1b; color: #f2b8ae; } }
+h1, .about-text h2, .source-card h2 { font-family: Georgia, "Times New Roman", serif; }
+.query-row button, .fb-chip.on { color: var(--on-accent); }
+.site-nav { box-shadow: var(--sh); border-bottom: 0; }

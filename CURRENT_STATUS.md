@@ -16,3 +16,8 @@ pm run publish:release), тест scripts/release-only.test.mjs. ADR-0018 доп
 - ADR-0030 (root `ds/docs/adr/0030-site-roles.md`): ds_site = «Библиотека» (github.io/ds_site_next, контент не пополняется), главный сайт — ds_app_site (github.io/ds_site). «Обучение» и «О нас» ведут на главный сайт (#244).
 
 > Записи до 2026-10-20: [docs/archive/current-status/CURRENT_STATUS-2026-09-19_2026-10-01.md](docs/archive/current-status/CURRENT_STATUS-2026-09-19_2026-10-01.md)
+
+## 2026-12-03 — #251: слои CSS и очистка артефактов (ADR-0028)
+- `app/globals.css` (307 строк) → точка входа с `@import` 13 слоёв `app/styles/*.css`; порядок правил сохранён дословно (проверено скриптом сравнения), дублей нет.
+- `scripts/clean-artifacts.mjs` (`npm run clean:artifacts`) удаляет `.pages-cache/`, `.next-static/`, `.next-check/`, `.next/` по whitelist; выполнено, освобождено ~1.1G.
+- Проверка: `npm run build` — `✓ Compiled successfully`, 46/46 страниц; в `.next/static/chunks/*.css` присутствуют все ключевые селекторы. Ребилд контейнера не требуется (менялся только CSS/скрипт, не функциональность).

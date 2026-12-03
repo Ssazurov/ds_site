@@ -1,0 +1,22 @@
+.about-text h2, .about-text h3 { font-size: 20px; }
+.project-line span { display: flex; align-items: center; gap: 6px; }
+.footer-credit { width: min(100% - 40px, 1080px); margin: 0 auto; padding: 0 0 14px; display: flex; align-items: center; gap: 6px; color: var(--ink-muted); font-size: 11px; }
+.nav-burger { margin-left: auto; position: relative; display: flex; align-items: center; }
+.nav-burger-trigger { background: none; border: 0; padding: 6px; display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+.nav-burger-trigger span { display: block; width: 20px; height: 2px; background: var(--accent-dark); border-radius: 1px; }
+.nav-burger-menu { left: auto; right: 0; }
+.learning-text .btn { display: inline-block; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: var(--on-accent); }
+.fb-sort[aria-label="Тема и категория"] .fb-select { width: auto; max-width: 42vw; }
+.fb-dates { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.fb-dates label { display: flex; align-items: center; gap: 8px; }
+.fb-dates .fb-lab { margin: 0; text-transform: none; letter-spacing: 0; font-size: 14px; }
+.fb-dates input[type="date"] { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--foreground); font: inherit; font-size: 14px; }
+.fb-dates input[type="date"].empty { color: #9ca3af; }
+@media (max-width: 640px) { .fb-sort[aria-label="Тема и категория"] { flex-wrap: nowrap; } .fb-sort[aria-label="Тема и категория"] label { min-width: 0; flex: 4 1 0; } .fb-sort[aria-label="Тема и категория"] label:last-child { flex: 6 1 0; } .fb-sort[aria-label="Тема и категория"] .fb-select { flex: 1; min-width: 0; width: 100%; max-width: none; } }
+.vote { display: inline-flex; gap: 6px; }
+.vote button { border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--foreground); padding: 3px 10px; font: inherit; font-size: 14px; }
+.vote button.on { background: var(--acbg); border-color: #d98e04; color: #d98e04; }
+.vote button { display: inline-flex; align-items: center; gap: 4px; }
+.about-text h1 { margin: 8px 0 18px; font-size: clamp(1.5rem, 5vw, 2rem); font-weight: 700; line-height: 1.2; color: var(--foreground); }
+.dl-btn { display: inline-block; padding: .6rem 1.2rem; border-radius: .6rem; background: var(--accent, #2f6f4f); color: #fff !important; text-decoration: none; font-weight: 600; }
+.dl-btn:hover { opacity: .9; }

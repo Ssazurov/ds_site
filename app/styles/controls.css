@@ -1,0 +1,25 @@
+.fav-btn { background: none; border: 0; padding: 0 0.25rem; font-size: 1.25rem; line-height: 1; cursor: pointer; color: inherit; }
+.fav-btn.on { color: #d98e04; }
+.fav-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.consent-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; justify-content: space-between; padding: 0.75rem 1rem; background: #fff; color: #222; border-top: 1px solid #ccc; box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1); }
+.consent-banner p { margin: 0; max-width: 60ch; font-size: 0.9rem; }
+.consent-actions { display: flex; gap: 0.5rem; }
+.fb-select { width: 100%; max-width: 320px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--foreground); font: inherit; font-size: 14px; }
+.tag-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.tag-chip { text-decoration: none; font-size: 0.85em; }
+.fb-sort { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 6px 0 12px; }
+.fb-sort[aria-label="Период и сортировка"] { margin-top: 6px; }
+.fb-sort label { display: flex; align-items: center; gap: 8px; }
+.fb-sort .fb-lab { margin: 0; text-transform: none; letter-spacing: 0; font-size: 14px; }
+.fb-sort input[type="date"] { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--foreground); font: inherit; font-size: 14px; }
+.fb-sort .fb-select { width: auto; }
+.fb input::placeholder, .fb-sort input::placeholder { color: #9ca3af; opacity: 1; }
+.fb-sort input[type="date"].empty { color: #9ca3af; }
+.fb-domain .fb-combo { flex: none; min-width: 0; max-width: 320px; }
+.fb-domain .fb-in { border-radius: 8px; box-shadow: none; padding: 0 10px; }
+.fb-domain .fb-in input { font-size: 14px; padding: 8px 0; }
+.scroll-top { position: fixed; right: 20px; bottom: 20px; z-index: 40; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--accent-dark); box-shadow: var(--sh); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s, transform .2s, visibility .2s, background .15s, color .15s, border-color .15s; }
+.scroll-top.visible { opacity: 1; visibility: visible; transform: none; }
+.scroll-top:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); box-shadow: var(--sh2); }
+.scroll-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) { .scroll-top { right: 14px; bottom: 14px; } }
