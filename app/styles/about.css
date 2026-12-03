@@ -1,0 +1,9 @@
+.about-header { max-width: none; }
+.about-header h1 { font-size: clamp(1.05rem, 4.65vw, 2.775rem); white-space: nowrap; }
+.about-text p { margin: 0 0 14px; }
+.about-text h3 { margin: 18px 0 8px; font-family: Georgia, "Times New Roman", serif; font-size: 17px; }
+.about-text a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+.about-text a:hover { text-decoration: underline; }
+.about-text .contact-list { padding-left: 0; }
+.about-text .contact-list a { display: inline-block; margin-left: 4px; padding: 4px 12px; border: 1px solid transparent; border-radius: 999px; background: var(--acbg); font-size: 14px; font-weight: 600; }
+.about-text .contact-list a:hover { border-color: var(--accent); text-decoration: none; }

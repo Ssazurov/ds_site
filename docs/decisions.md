@@ -22,3 +22,10 @@
 **Файл**: [adr/0027-words-catalog-print.md](adr/0027-words-catalog-print.md)
 
 `/words` — каталог слов из ds_words с фильтрами по теме/возрасту; `/words/print` — печать набора карточек в PDF через `window.print()`. Данные и картинки — локальный скрипт `scripts/export-words.mjs`, коммитятся в репозиторий.
+
+## ADR-0028: Слои CSS и очистка артефактов сборки
+**Дата**: 2026-12-03  
+**Статус**: Принято  
+**Файл**: [adr/0028-css-layers-and-artifacts.md](adr/0028-css-layers-and-artifacts.md)
+
+`app/globals.css` — только `@import` слоёв `app/styles/*` в фиксированном порядке (порядок правил сохранён). Runtime-артефакты (`.pages-cache`, `.next-static`, `.next-check`, `.next`) удаляются `npm run clean:artifacts` (whitelist-скрипт).

@@ -12,7 +12,8 @@
     "test:export": "node --test scripts/export-lib.test.mjs lib/favorites-core.test.mjs",
     "build:static": "node scripts/publish-pages.mjs --skip-export --dry-run",
     "publish:pages": "node scripts/publish-pages.mjs",
-    "publish:release": "node scripts/publish-pages.mjs --release-only"
+    "publish:release": "node scripts/publish-pages.mjs --release-only",
+    "clean:artifacts": "node scripts/clean-artifacts.mjs"
   },
   "dependencies": {
     "minisearch": "^7.2.0",
