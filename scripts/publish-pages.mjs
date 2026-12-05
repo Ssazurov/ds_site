@@ -202,6 +202,9 @@ function buildNext() {
   rmSync(OUT, { recursive: true, force: true });
   const env = {
     ...process.env,
+    // Дочерний next build наследует NODE_ENV=development от dev-сервера :3000,
+    // из-за чего падает на prerender /_global-error (useContext of null).
+    NODE_ENV: "production",
     NEXT_PUBLIC_STATIC_EXPORT: "1",
     NEXT_DIST_DIR: OUT, // не трогаем .next внутренней сборки
     NEXT_PUBLIC_BASE_PATH: BASE_PATH,
