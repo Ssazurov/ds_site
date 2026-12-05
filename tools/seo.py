@@ -88,6 +88,7 @@ def main():
             '<meta property="og:image:width" content="1200">'
             '<meta property="og:image:height" content="630">'
             '<meta name="twitter:card" content="summary_large_image">'
+            '<meta name="yandex-verification" content="9247fa4f4b55982f">'
             '<!--/seo-->'
         ) % (e(desc), url, NAME, e(title), e(desc), url, BASE, OG)
         s = s.replace('</head>', block + '</head>', 1)
