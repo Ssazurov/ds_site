@@ -75,7 +75,8 @@
       "sha256": "93f16f99a377e059b0091d4b4f746cab7a117c1aff0d095d263fe3ef266d3cec",
       "apk_url": "/download/ds_app-0.24.1.apk",
       "build": 57,
-      "rustore": true
+      "rustore": true,
+      "gh_apk_url": "https://github.com/Ssazurov/ds_app_site/releases/download/v0.24.1/ds_app-0.24.1.apk"
     }
   ]
 }
