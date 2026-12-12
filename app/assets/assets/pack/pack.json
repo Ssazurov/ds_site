@@ -6784,23 +6784,9 @@
    "prio": 2
   },
   {
-   "id": "to_bake",
-   "section": "actions",
-   "order": 13,
-   "image": "images/to_bake.webp",
-   "text": {
-    "ru": "печь"
-   },
-   "audio": {
-    "ru": "audio/ru/to_bake.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_bathe",
    "section": "actions",
-   "order": 14,
+   "order": 13,
    "image": "images/to_bathe.webp",
    "text": {
     "ru": "принимать ванну"
@@ -6814,7 +6800,7 @@
   {
    "id": "to_bite",
    "section": "actions",
-   "order": 15,
+   "order": 14,
    "image": "images/to_bite.webp",
    "text": {
     "ru": "кусать"
@@ -6828,7 +6814,7 @@
   {
    "id": "to_blink",
    "section": "actions",
-   "order": 16,
+   "order": 15,
    "image": "images/to_blink.webp",
    "text": {
     "ru": "моргать"
@@ -6842,7 +6828,7 @@
   {
    "id": "to_blow",
    "section": "actions",
-   "order": 17,
+   "order": 16,
    "image": "images/to_blow.webp",
    "text": {
     "ru": "дуть"
@@ -6856,7 +6842,7 @@
   {
    "id": "to_carry",
    "section": "actions",
-   "order": 18,
+   "order": 17,
    "image": "images/to_carry.webp",
    "text": {
     "ru": "нести"
@@ -6870,7 +6856,7 @@
   {
    "id": "to_change_mind",
    "section": "actions",
-   "order": 19,
+   "order": 18,
    "image": "images/to_change_mind.webp",
    "text": {
     "ru": "передумать"
@@ -6884,7 +6870,7 @@
   {
    "id": "to_chase",
    "section": "actions",
-   "order": 20,
+   "order": 19,
    "image": "images/to_chase.webp",
    "text": {
     "ru": "преследовать"
@@ -6898,7 +6884,7 @@
   {
    "id": "to_chew",
    "section": "actions",
-   "order": 21,
+   "order": 20,
    "image": "images/to_chew.webp",
    "text": {
     "ru": "жевать"
@@ -6910,43 +6896,15 @@
    "prio": 2
   },
   {
-   "id": "to_chop",
-   "section": "actions",
-   "order": 22,
-   "image": "images/to_chop.webp",
-   "text": {
-    "ru": "нарезать"
-   },
-   "audio": {
-    "ru": "audio/ru/to_chop.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_clean_window",
    "section": "actions",
-   "order": 23,
+   "order": 21,
    "image": "images/to_clean_window.webp",
    "text": {
     "ru": "мыть окно"
    },
    "audio": {
     "ru": "audio/ru/to_clean_window.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
-   "id": "to_climb_up",
-   "section": "actions",
-   "order": 24,
-   "image": "images/to_climb_up.webp",
-   "text": {
-    "ru": "взбираться вверх"
-   },
-   "audio": {
-    "ru": "audio/ru/to_climb_up.mp3"
    },
    "pos": "v",
    "prio": 2
@@ -6966,23 +6924,9 @@
    "prio": 2
   },
   {
-   "id": "to_cover_food",
-   "section": "actions",
-   "order": 25,
-   "image": "images/to_cover_food.webp",
-   "text": {
-    "ru": "запекать"
-   },
-   "audio": {
-    "ru": "audio/ru/to_cover_food.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_crawl",
    "section": "actions",
-   "order": 26,
+   "order": 22,
    "image": "images/to_crawl.webp",
    "text": {
     "ru": "ползти"
@@ -6996,7 +6940,7 @@
   {
    "id": "to_crush",
    "section": "actions",
-   "order": 27,
+   "order": 23,
    "image": "images/to_crush.webp",
    "text": {
     "ru": "давить"
@@ -7010,7 +6954,7 @@
   {
    "id": "to_daydream",
    "section": "actions",
-   "order": 28,
+   "order": 24,
    "image": "images/to_daydream.webp",
    "text": {
     "ru": "мечтать"
@@ -7024,7 +6968,7 @@
   {
    "id": "to_drip",
    "section": "actions",
-   "order": 29,
+   "order": 25,
    "image": "images/to_drip.webp",
    "text": {
     "ru": "капать"
@@ -7036,23 +6980,9 @@
    "prio": 2
   },
   {
-   "id": "to_drown",
-   "section": "actions",
-   "order": 30,
-   "image": "images/to_drown.webp",
-   "text": {
-    "ru": "тонуть"
-   },
-   "audio": {
-    "ru": "audio/ru/to_drown.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_dust",
    "section": "actions",
-   "order": 31,
+   "order": 26,
    "image": "images/to_dust.webp",
    "text": {
     "ru": "вытирать пыль"
@@ -7066,7 +6996,7 @@
   {
    "id": "to_escape",
    "section": "actions",
-   "order": 32,
+   "order": 27,
    "image": "images/to_escape.webp",
    "text": {
     "ru": "сбежать"
@@ -7078,37 +7008,9 @@
    "prio": 2
   },
   {
-   "id": "to_fall_off",
-   "section": "actions",
-   "order": 33,
-   "image": "images/to_fall_off.webp",
-   "text": {
-    "ru": "падать"
-   },
-   "audio": {
-    "ru": "audio/ru/to_fall_off.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
-   "id": "to_fry",
-   "section": "actions",
-   "order": 34,
-   "image": "images/to_fry.webp",
-   "text": {
-    "ru": "жарить"
-   },
-   "audio": {
-    "ru": "audio/ru/to_fry.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_get_dressed",
    "section": "actions",
-   "order": 35,
+   "order": 28,
    "image": "images/to_get_dressed.webp",
    "text": {
     "ru": "одеться"
@@ -7120,51 +7022,9 @@
    "prio": 2
   },
   {
-   "id": "to_go_in",
-   "section": "actions",
-   "order": 36,
-   "image": "images/to_go_in.webp",
-   "text": {
-    "ru": "войти"
-   },
-   "audio": {
-    "ru": "audio/ru/to_go_in.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
-   "id": "to_grow",
-   "section": "actions",
-   "order": 37,
-   "image": "images/to_grow.webp",
-   "text": {
-    "ru": "расти"
-   },
-   "audio": {
-    "ru": "audio/ru/to_grow.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
-   "id": "to_hang",
-   "section": "actions",
-   "order": 38,
-   "image": "images/to_hang.webp",
-   "text": {
-    "ru": "висеть"
-   },
-   "audio": {
-    "ru": "audio/ru/to_hang.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_hear",
    "section": "actions",
-   "order": 39,
+   "order": 29,
    "image": "images/to_hear.webp",
    "text": {
     "ru": "слышать"
@@ -7176,23 +7036,9 @@
    "prio": 2
   },
   {
-   "id": "to_hold",
-   "section": "actions",
-   "order": 40,
-   "image": "images/to_hold.webp",
-   "text": {
-    "ru": "держать"
-   },
-   "audio": {
-    "ru": "audio/ru/to_hold.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_knock",
    "section": "actions",
-   "order": 41,
+   "order": 30,
    "image": "images/to_knock.webp",
    "text": {
     "ru": "стучать"
@@ -7206,7 +7052,7 @@
   {
    "id": "to_melt",
    "section": "actions",
-   "order": 42,
+   "order": 31,
    "image": "images/to_melt.webp",
    "text": {
     "ru": "таять"
@@ -7218,23 +7064,9 @@
    "prio": 2
   },
   {
-   "id": "to_move",
-   "section": "actions",
-   "order": 43,
-   "image": "images/to_move.webp",
-   "text": {
-    "ru": "двигаться"
-   },
-   "audio": {
-    "ru": "audio/ru/to_move.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_order",
    "section": "actions",
-   "order": 44,
+   "order": 32,
    "image": "images/to_order.webp",
    "text": {
     "ru": "заказать"
@@ -7248,7 +7080,7 @@
   {
    "id": "to_pick",
    "section": "actions",
-   "order": 45,
+   "order": 33,
    "image": "images/to_pick.webp",
    "text": {
     "ru": "выбрать"
@@ -7262,7 +7094,7 @@
   {
    "id": "to_pick_up",
    "section": "actions",
-   "order": 46,
+   "order": 34,
    "image": "images/to_pick_up.webp",
    "text": {
     "ru": "поднять"
@@ -7276,7 +7108,7 @@
   {
    "id": "to_polish_nails",
    "section": "actions",
-   "order": 47,
+   "order": 35,
    "image": "images/to_polish_nails.webp",
    "text": {
     "ru": "маникюр"
@@ -7290,7 +7122,7 @@
   {
    "id": "to_push_down",
    "section": "actions",
-   "order": 48,
+   "order": 36,
    "image": "images/to_push_down.webp",
    "text": {
     "ru": "сжимать"
@@ -7304,7 +7136,7 @@
   {
    "id": "to_put_away",
    "section": "actions",
-   "order": 49,
+   "order": 37,
    "image": "images/to_put_away.webp",
    "text": {
     "ru": "убрать"
@@ -7318,7 +7150,7 @@
   {
    "id": "to_reach_for",
    "section": "actions",
-   "order": 50,
+   "order": 38,
    "image": "images/to_reach_for.webp",
    "text": {
     "ru": "дотянуться"
@@ -7332,7 +7164,7 @@
   {
    "id": "to_read_book",
    "section": "actions",
-   "order": 51,
+   "order": 39,
    "image": "images/to_read_book.webp",
    "text": {
     "ru": "читать книгу"
@@ -7346,7 +7178,7 @@
   {
    "id": "to_rest",
    "section": "actions",
-   "order": 52,
+   "order": 40,
    "image": "images/to_rest.webp",
    "text": {
     "ru": "отдыхать"
@@ -7360,7 +7192,7 @@
   {
    "id": "to_rub",
    "section": "actions",
-   "order": 53,
+   "order": 41,
    "image": "images/to_rub.webp",
    "text": {
     "ru": "тереть"
@@ -7374,7 +7206,7 @@
   {
    "id": "to_scoop",
    "section": "actions",
-   "order": 54,
+   "order": 42,
    "image": "images/to_scoop.webp",
    "text": {
     "ru": "черпать"
@@ -7388,7 +7220,7 @@
   {
    "id": "to_sew",
    "section": "actions",
-   "order": 55,
+   "order": 43,
    "image": "images/to_sew.webp",
    "text": {
     "ru": "шить"
@@ -7402,7 +7234,7 @@
   {
    "id": "to_shave",
    "section": "actions",
-   "order": 56,
+   "order": 44,
    "image": "images/to_shave.webp",
    "text": {
     "ru": "бриться"
@@ -7416,7 +7248,7 @@
   {
    "id": "to_shout",
    "section": "actions",
-   "order": 57,
+   "order": 45,
    "image": "images/to_shout.webp",
    "text": {
     "ru": "кричать"
@@ -7430,7 +7262,7 @@
   {
    "id": "to_smear",
    "section": "actions",
-   "order": 58,
+   "order": 46,
    "image": "images/to_smear.webp",
    "text": {
     "ru": "мазать"
@@ -7442,23 +7274,9 @@
    "prio": 2
   },
   {
-   "id": "to_stamp",
-   "section": "actions",
-   "order": 59,
-   "image": "images/to_stamp.webp",
-   "text": {
-    "ru": "топать"
-   },
-   "audio": {
-    "ru": "audio/ru/to_stamp.mp3"
-   },
-   "pos": "v",
-   "prio": 2
-  },
-  {
    "id": "to_stroke",
    "section": "actions",
-   "order": 60,
+   "order": 47,
    "image": "images/to_stroke.webp",
    "text": {
     "ru": "гладить"
@@ -7472,7 +7290,7 @@
   {
    "id": "to_study",
    "section": "actions",
-   "order": 61,
+   "order": 48,
    "image": "images/to_study.webp",
    "text": {
     "ru": "учиться"
@@ -7486,7 +7304,7 @@
   {
    "id": "to_tidy_up",
    "section": "actions",
-   "order": 62,
+   "order": 49,
    "image": "images/to_tidy_up.webp",
    "text": {
     "ru": "прибраться"
@@ -7500,7 +7318,7 @@
   {
    "id": "to_trace",
    "section": "actions",
-   "order": 63,
+   "order": 50,
    "image": "images/to_trace.webp",
    "text": {
     "ru": "обвести"
@@ -7514,7 +7332,7 @@
   {
    "id": "to_undress",
    "section": "actions",
-   "order": 64,
+   "order": 51,
    "image": "images/to_undress.webp",
    "text": {
     "ru": "раздеться"
@@ -7528,7 +7346,7 @@
   {
    "id": "to_vomit",
    "section": "actions",
-   "order": 65,
+   "order": 52,
    "image": "images/to_vomit.webp",
    "text": {
     "ru": "рвать"
@@ -7542,7 +7360,7 @@
   {
    "id": "to_wash_face",
    "section": "actions",
-   "order": 66,
+   "order": 53,
    "image": "images/to_wash_face.webp",
    "text": {
     "ru": "мыть лицо"
@@ -7556,7 +7374,7 @@
   {
    "id": "to_wash_up",
    "section": "actions",
-   "order": 67,
+   "order": 54,
    "image": "images/to_wash_up.webp",
    "text": {
     "ru": "вымыть"
@@ -7570,7 +7388,7 @@
   {
    "id": "to_weigh_person",
    "section": "actions",
-   "order": 68,
+   "order": 55,
    "image": "images/to_weigh_person.webp",
    "text": {
     "ru": "взвеситься"
@@ -7584,7 +7402,7 @@
   {
    "id": "to_write",
    "section": "actions",
-   "order": 69,
+   "order": 56,
    "image": "images/to_write.webp",
    "text": {
     "ru": "написать"
@@ -7598,7 +7416,7 @@
   {
    "id": "to_yawn",
    "section": "actions",
-   "order": 70,
+   "order": 57,
    "image": "images/to_yawn.webp",
    "text": {
     "ru": "зевать"

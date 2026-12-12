@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Методическое пособие",
-  "subtitle": "Программа занятий по книге П. Л. Жияновой «Малыш с синдромом Дауна»",
+  "subtitle": "Программа занятий по книге П. Л. Жияновой «Малыш с синдромом Дауна», дополненная методиками для детей с РАС (Нуриева, МФЯС, Янушко).",
   "programs": [
     {
       "id": "understanding",
@@ -23,7 +23,7 @@
               "engine": "guess",
               "stage": 4,
               "level": "L1",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "игрушечные зайка и мишка"
               ],
@@ -49,8 +49,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             },
             {
@@ -60,7 +59,7 @@
               "engine": "guess",
               "stage": 4,
               "level": "L1",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "игрушечные зайка и мишка"
               ],
@@ -91,8 +90,7 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             }
           ]
@@ -111,7 +109,7 @@
               "engine": "guess",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "зайка, мишка, расчёска, ложка"
               ],
@@ -142,8 +140,7 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             },
             {
@@ -153,7 +150,7 @@
               "engine": "guess",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "зайка, мишка, расчёска, ложка"
               ],
@@ -179,8 +176,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             }
           ]
@@ -199,7 +195,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "большой и маленький зайка",
                 "мочалка",
@@ -227,8 +223,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             }
           ]
@@ -247,7 +242,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "зайки и мишки 2 размеров",
                 "красная и синяя коробки"
@@ -274,8 +269,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             }
           ]
@@ -294,7 +288,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L4",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "большой и маленький мишка",
                 "полотенце",
@@ -327,8 +321,7 @@
               ],
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_LOGORITMIKA",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_LOGORITMIKA"
               ]
             },
             {
@@ -338,7 +331,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L4",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "игрушки: большой и маленький ребёнок",
                 "ложка",
@@ -371,8 +364,7 @@
               ],
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ]
             }
           ]
@@ -399,7 +391,7 @@
               "engine": "words",
               "stage": 4,
               "level": "L1",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки с картинками"
               ],
@@ -433,7 +425,7 @@
               "engine": "words",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: машина, автобус, собака, кошка"
               ],
@@ -457,8 +449,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             },
             {
@@ -468,7 +459,7 @@
               "engine": "words",
               "stage": 4,
               "level": "L1",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: хлеб, молоко, каша"
               ],
@@ -492,8 +483,7 @@
               },
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ],
               "order": 1
             },
@@ -504,7 +494,7 @@
               "engine": "words",
               "stage": 4,
               "level": "L1",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: кошка, собака, корова"
               ],
@@ -528,10 +518,43 @@
               },
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ],
               "order": 2
+            },
+            {
+              "id": "v_nouns",
+              "title": "Словарь: существительные — карточки",
+              "goal": "Расширение словарного запаса: изучение существительных через карточки.",
+              "engine": "words",
+              "stage": 4,
+              "level": "L1",
+              "area": "cognition",
+              "materials": [
+                "карточки с существительными"
+              ],
+              "steps": [
+                "Покажите карточку, назовите слово.",
+                "Попросите ребёнка повторить.",
+                "Чередуйте знакомые и новые слова."
+              ],
+              "speech_support": "называние существительных",
+              "next_when": "Ребёнок называет 10–15 существительных по карточке.",
+              "diary_skill_ids": [
+                "5.cog.3"
+              ],
+              "source": "Жиянова П. Л. Глава 2. Словарь",
+              "digitizable": "high",
+              "status": "needs_review",
+              "data_ref": {
+                "game": "words",
+                "section": "animals",
+                "label": "Животные"
+              },
+              "refs": [
+                "SD_VOCAB",
+                "SD_SEEANDLEARN"
+              ]
             }
           ]
         },
@@ -549,7 +572,7 @@
               "engine": "words",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "сюжетные картинки"
               ],
@@ -573,8 +596,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             },
             {
@@ -584,7 +606,7 @@
               "engine": "words",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "сюжетные картинки"
               ],
@@ -608,8 +630,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZHIYANOVA2015"
               ]
             }
           ]
@@ -636,7 +657,7 @@
               "engine": "phrase",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: киса, спит"
               ],
@@ -657,8 +678,7 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZAPUSK2018"
               ]
             },
             {
@@ -668,7 +688,7 @@
               "engine": "phrase",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: папа, молоток"
               ],
@@ -689,8 +709,7 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZAPUSK2018"
               ]
             },
             {
@@ -700,7 +719,7 @@
               "engine": "phrase",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: дай, мяч",
                 "мяч"
@@ -723,8 +742,7 @@
               },
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ],
               "order": 1
             },
@@ -735,7 +753,7 @@
               "engine": "phrase",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки: ещё, катать",
                 "машинка"
@@ -758,8 +776,7 @@
               },
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ],
               "order": 2
             }
@@ -779,7 +796,7 @@
               "engine": "sentences",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "сюжетные картинки"
               ],
@@ -800,8 +817,7 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_ZAPUSK2018"
               ]
             }
           ]
@@ -823,12 +839,18 @@
           "lessons": [
             {
               "id": "r0_nur_piktogram",
-              "title": "Пиктограмма → предмет",
-              "goal": "Неречевой ребёнок соотносит пиктограмму с предметом и показывает нужный предмет (по Нуриевой).",
+              "title": {
+                "ru": "Пиктограмма → предмет",
+                "en": "Picture → object"
+              },
+              "goal": {
+                "ru": "Неречевой ребёнок соотносит пиктограмму с предметом и показывает нужный предмет (по Нуриевой).",
+                "en": "A non-verbal child matches a picture to an object and points to the requested object (after Nurieva)."
+              },
               "engine": "guess",
               "stage": 4,
               "level": "L1",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "пиктограммы",
                 "предметы"
@@ -838,12 +860,22 @@
                 "Назовите предмет, найдите его среди 2–3.",
                 "Постепенно увеличивайте число предметов."
               ],
-              "speech_support": "называние предмета вслух",
-              "next_when": "Ребёнок соотносит 5–6 пиктограмм с предметами.",
+              "speech_support": {
+                "ru": "называние предмета вслух",
+                "en": "naming the object aloud"
+              },
+              "next_when": {
+                "ru": "Ребёнок соотносит 5–6 пиктограмм с предметами.",
+                "en": "The child matches 5–6 pictures to objects."
+              },
               "diary_skill_ids": [
-                "5.cog.8"
+                "5.cog.8",
+                "6.cog.1"
               ],
-              "source": "Нуриева Л. Г. «Развитие речи у аутичных детей»",
+              "source": {
+                "ru": "Нуриева Л. Г. «Развитие речи у аутичных детей»",
+                "en": "Nurieva L. G. «Developing speech in autistic children»"
+              },
               "digitizable": "high",
               "status": "needs_review",
               "data_ref": {
@@ -858,20 +890,25 @@
                 "Послушай слово.",
                 "Нажми на подходящую картинку."
               ],
-"refs": [
-                "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015",
-                "SD_ZHIYANOVA_COMM2020"
+              "refs": [
+                "ASD_NURIEVA",
+                "SD_GLOBAL_READING"
               ]
             },
             {
               "id": "r0_nur_sklad",
-              "title": "Склады: собери слово из слогов",
-              "goal": "Ребёнок складывает слово из слогов-складов (слогосложение) по методике Нуриевой.",
+              "title": {
+                "ru": "Склады: собери слово из слогов",
+                "en": "Syllables: build a word from syllables"
+              },
+              "goal": {
+                "ru": "Ребёнок складывает слово из слогов-складов (слогосложение) по методике Нуриевой.",
+                "en": "The child builds a word from syllable-blocks (syllable composition) after Nurieva."
+              },
               "engine": "phrase",
               "stage": 5,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточки-склады",
                 "картинки"
@@ -881,27 +918,45 @@
                 "Разложите склады, ребёнок собирает слово.",
                 "Произнесите слово целиком."
               ],
-              "speech_support": "пропевание слогов",
-              "next_when": "Ребёнок собирает 3–4 слова из складов.",
+              "speech_support": {
+                "ru": "пропевание слогов",
+                "en": "singing the syllables"
+              },
+              "next_when": {
+                "ru": "Ребёнок собирает 3–4 слова из складов.",
+                "en": "The child builds 3–4 words from syllables."
+              },
               "diary_skill_ids": [
-                "5.cog.8"
+                "5.cog.8",
+                "6.cog.2"
               ],
-              "source": "Нуриева Л. Г.; слогосложение",
+              "source": {
+                "ru": "Нуриева Л. Г.; слогосложение",
+                "en": "Nurieva L. G.; syllable composition"
+              },
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
-                "ASD_NURIEVA",
-                "SD_ZHIYANOVA_COMM2020"
-              ]
+                "ASD_NURIEVA"
+              ],
+              "data_ref": {
+                "game": "phrase"
+              }
             },
             {
               "id": "r0_nur_analiz",
-              "title": "Звуко-буквенный анализ слова",
-              "goal": "Ребёнок выделяет первый звук в слове и подбирает букву (переход от глобального чтения к звуко-буквенному анализу).",
+              "title": {
+                "ru": "Звуко-буквенный анализ слова",
+                "en": "Sound-letter analysis of a word"
+              },
+              "goal": {
+                "ru": "Ребёнок выделяет первый звук в слове и подбирает букву (переход от глобального чтения к звуко-буквенному анализу).",
+                "en": "The child identifies the first sound in a word and picks the letter (transition from global reading to sound-letter analysis)."
+              },
               "engine": "letter",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "таблички с буквами",
                 "картинки"
@@ -911,19 +966,32 @@
                 "Ребёнок находит букву этого звука.",
                 "Соотнесите букву с картинкой."
               ],
-              "speech_support": "выделение первого звука",
-              "next_when": "Ребёнок находит первую букву в 3–4 словах.",
+              "speech_support": {
+                "ru": "выделение первого звука",
+                "en": "identifying the first sound"
+              },
+              "next_when": {
+                "ru": "Ребёнок находит первую букву в 3–4 словах.",
+                "en": "The child finds the first letter in 3–4 words."
+              },
               "diary_skill_ids": [
-                "5.cog.8"
+                "6.cog.3"
               ],
-              "source": "Нуриева Л. Г.; звуко-буквенный анализ",
+              "source": {
+                "ru": "Нуриева Л. Г.; звуко-буквенный анализ",
+                "en": "Nurieva L. G.; sound-letter analysis"
+              },
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
                 "ASD_NURIEVA",
-                "SD_GLOBAL_READING",
-                "SD_ZHIYANOVA_COMM2020"
-              ]
+                "SD_GLOBAL_READING"
+              ],
+              "data_ref": {
+                "game": "letter",
+                "mode": "trace",
+                "letter": "А"
+              }
             }
           ]
         },
@@ -941,7 +1009,7 @@
               "engine": "words",
               "stage": 5,
               "level": "L1",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "набор из 4 карточек"
               ],
@@ -968,8 +1036,7 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_NURIEVA"
               ]
             },
             {
@@ -979,7 +1046,7 @@
               "engine": "guess",
               "stage": 5,
               "level": "L1",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карты лото",
                 "карточки"
@@ -1007,8 +1074,7 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ]
             }
           ]
@@ -1027,7 +1093,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "таблички со словами",
                 "картинки"
@@ -1061,8 +1127,7 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_NURIEVA"
               ]
             },
             {
@@ -1072,7 +1137,7 @@
               "engine": "phrase",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "таблички: «кукла спит», «кошка ест»"
               ],
@@ -1095,8 +1160,7 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ]
             },
             {
@@ -1106,7 +1170,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "таблички со словами: мама, папа, кот"
               ],
@@ -1137,8 +1201,7 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_ZHIYANOVA2015",
-                "ASD_NURIEVA",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_NURIEVA"
               ],
               "order": 1
             }
@@ -1158,7 +1221,7 @@
               "engine": "sentences",
               "stage": 6,
               "level": "L3",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "таблички с предложениями"
               ],
@@ -1181,8 +1244,7 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_SEEANDLEARN"
               ]
             }
           ]
@@ -1209,7 +1271,7 @@
               "engine": "communicator",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "карточки жестов"
               ],
@@ -1232,8 +1294,7 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_PICTO"
               ]
             },
             {
@@ -1243,7 +1304,7 @@
               "engine": "communicator",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "карточки жестов"
               ],
@@ -1266,8 +1327,7 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_PICTO"
               ]
             },
             {
@@ -1277,7 +1337,7 @@
               "engine": "communicator",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "карточки жестов",
                 "желанный предмет"
@@ -1300,8 +1360,7 @@
               },
               "refs": [
                 "ASD_PECS",
-                "SD_MAKATON",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_MAKATON"
               ],
               "order": 1
             },
@@ -1312,7 +1371,7 @@
               "engine": "communicator",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "карточка жеста «стоп»"
               ],
@@ -1334,8 +1393,7 @@
               },
               "refs": [
                 "ASD_PECS",
-                "SD_PICTO",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_PICTO"
               ],
               "order": 2
             },
@@ -1346,7 +1404,7 @@
               "engine": "gestures",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "желанный предмет",
                 "мяч или машинка для игры"
@@ -1376,8 +1434,7 @@
               ],
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ],
               "order": 3
             },
@@ -1388,7 +1445,7 @@
               "engine": "gestures",
               "stage": 4,
               "level": "L1",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "карточка жеста «стоп»"
               ],
@@ -1417,8 +1474,7 @@
               ],
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ],
               "order": 4
             }
@@ -1438,7 +1494,7 @@
               "engine": "communicator",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки жестов",
                 "предметы"
@@ -1462,8 +1518,7 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_PICTO"
               ]
             }
           ]
@@ -1482,7 +1537,7 @@
               "engine": "communicator",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки животных",
                 "карточки жестов"
@@ -1506,8 +1561,7 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO",
-                "SD_ZHIYANOVA_COMM2020"
+                "SD_PICTO"
               ]
             }
           ]
@@ -1526,7 +1580,7 @@
               "engine": "pecs",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "желанный предмет (мяч, печенье)",
                 "карточка-пиктограмма этого предмета"
@@ -1555,8 +1609,7 @@
                 "Получи предмет и похвалу."
               ],
               "refs": [
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ]
             },
             {
@@ -1566,7 +1619,7 @@
               "engine": "pecs",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточка-пиктограмма",
                 "желанный предмет"
@@ -1595,8 +1648,7 @@
                 "Получи предмет."
               ],
               "refs": [
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ]
             },
             {
@@ -1606,7 +1658,7 @@
               "engine": "pecs",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "две карточки: желанный и нейтральный предмет",
                 "оба предмета"
@@ -1636,8 +1688,7 @@
                 "Выбери нужную карточку и обменяй её на предмет."
               ],
               "refs": [
-                "ASD_PECS",
-                "SD_ZHIYANOVA_COMM2020"
+                "ASD_PECS"
               ]
             },
             {
@@ -1649,7 +1700,7 @@
               "engine": "pecs",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточка-пиктограмма «Я хочу»",
                 "2–3 карточки-пиктограммы предметов",
@@ -1692,7 +1743,7 @@
               "engine": "pecs",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточка-пиктограмма «Я вижу»",
                 "карточки-пиктограммы предметов и действий",
@@ -1800,6 +1851,36 @@
               "refs": [
                 "SD_LOGORITMIKA",
                 "SD_OROFACIAL"
+              ]
+            },
+            {
+              "id": "m_fingers",
+              "title": "Пальчиковые игры: сорока-ворона",
+              "goal": "Развитие мелкой моторики и координации пальцев через пальчиковую игру.",
+              "engine": "build",
+              "stage": 4,
+              "level": "L1",
+              "area": "motor",
+              "materials": [],
+              "steps": [
+                "Покажите движение «сорока-ворона»: сгибайте пальцы по очереди.",
+                "Повторите вместе с ребёнком 3–5 раз.",
+                "Добавьте ритмичный текст: «Сорока-ворона, где ты была?»."
+              ],
+              "speech_support": "ритмичный текст игры",
+              "next_when": "Ребёнок повторяет последовательность движений 3 раза.",
+              "diary_skill_ids": [
+                "5.motor.1"
+              ],
+              "source": "Жиянова П. Л. Приложение 5. Стимуляция движений кистей",
+              "digitizable": "high",
+              "status": "needs_review",
+              "data_ref": {
+                "game": "build"
+              },
+              "refs": [
+                "SD_MOTOR",
+                "SD_FINGERPLAY"
               ]
             }
           ]
@@ -2051,6 +2132,37 @@
                 "SD_LOGORITMIKA"
               ],
               "order": 1
+            },
+            {
+              "id": "b_exhale",
+              "title": "Речевое дыхание: усиленный выдох",
+              "goal": "Углубление вдоха и усиление выдоха через игровые упражнения.",
+              "engine": "parent",
+              "stage": 5,
+              "level": "L1",
+              "area": "motor",
+              "materials": [
+                "вата",
+                "мыльные пузыри",
+                "трубочка"
+              ],
+              "steps": [
+                "Покажите ребёнку, как дуть на ватный комочек.",
+                "Попросите повторить: глубокий вдох, плавный выдох.",
+                "Используйте мыльные пузыри для визуализации выдоха."
+              ],
+              "speech_support": "слова «дуй», «пух»",
+              "next_when": "Ребёнок делает 3–5 плавных выдохов подряд.",
+              "diary_skill_ids": [
+                "5.motor.1"
+              ],
+              "source": "Жиянова П. Л. Приложение 10. О дыхании",
+              "digitizable": "low",
+              "status": "needs_review",
+              "refs": [
+                "SD_OROFACIAL",
+                "SD_PHONEMATIC"
+              ]
             }
           ]
         },
@@ -2463,7 +2575,7 @@
               "engine": "build",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "ящик форм",
                 "фигуры"
@@ -2496,7 +2608,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточки лото"
               ],
@@ -2532,7 +2644,7 @@
               "engine": "guess",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточки лото по интересам"
               ],
@@ -2583,7 +2695,7 @@
               "engine": "stories",
               "stage": 6,
               "level": "L2",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "сюжетные игрушки",
                 "бытовые предметы"
@@ -2618,7 +2730,7 @@
               "engine": "stories",
               "stage": 6,
               "level": "L2",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "аудиозаписи",
                 "погремушки"
@@ -2654,8 +2766,14 @@
           "lessons": [
             {
               "id": "pl_sensory_water",
-              "title": "Игра с водой",
-              "goal": "Ребёнок получает сенсорный опыт с водой и удерживает контакт со взрослым (Янушко; сенсорная интеграция).",
+              "title": {
+                "ru": "Игра с водой",
+                "en": "Playing with water"
+              },
+              "goal": {
+                "ru": "Ребёнок получает сенсорный опыт с водой и удерживает контакт со взрослым (Янушко; сенсорная интеграция).",
+                "en": "The child gains sensory experience with water and keeps contact with the adult (Yanushko; sensory integration)."
+              },
               "engine": "parent",
               "stage": 5,
               "level": "L2",
@@ -2670,10 +2788,21 @@
                 "Играйте вместе: лейте, плескайте.",
                 "Комментируйте действия, ждите ответа ребёнка."
               ],
-              "speech_support": "слова «лей», «плюх»",
-              "next_when": "Ребёнок участвует в игре 2–3 минуты.",
-              "diary_skill_ids": [],
-              "source": "Янушко Е. А. «Игры с аутичным ребёнком»",
+              "speech_support": {
+                "ru": "слова «лей», «плюх»",
+                "en": "words «pour», «splash»"
+              },
+              "next_when": {
+                "ru": "Ребёнок участвует в игре 2–3 минуты.",
+                "en": "The child takes part in play for 2–3 minutes."
+              },
+              "diary_skill_ids": [
+                "5.motor.1"
+              ],
+              "source": {
+                "ru": "Янушко Е. А. «Игры с аутичным ребёнком»",
+                "en": "Yanushko E. A. «Games with an autistic child»"
+              },
               "digitizable": "low",
               "status": "later",
               "note": "нужны реальные материалы и родитель",
@@ -2684,8 +2813,14 @@
             },
             {
               "id": "pl_sensory_sand",
-              "title": "Песок и крупы",
-              "goal": "Ребёнок исследует песок и крупы, развивая сенсорный опыт и контакт (Янушко).",
+              "title": {
+                "ru": "Песок и крупы",
+                "en": "Sand and cereals"
+              },
+              "goal": {
+                "ru": "Ребёнок исследует песок и крупы, развивая сенсорный опыт и контакт (Янушко).",
+                "en": "The child explores sand and cereals, developing sensory experience and contact (Yanushko)."
+              },
               "engine": "parent",
               "stage": 5,
               "level": "L2",
@@ -2700,10 +2835,21 @@
                 "Играйте вместе: пересыпайте, ищите.",
                 "Комментируйте и ждите ответа."
               ],
-              "speech_support": "слова «сыпь», «найди»",
-              "next_when": "Ребёнок участвует в игре 2–3 минуты.",
-              "diary_skill_ids": [],
-              "source": "Янушко Е. А. «Игры с аутичным ребёнком»",
+              "speech_support": {
+                "ru": "слова «сыпь», «найди»",
+                "en": "words «pour», «find»"
+              },
+              "next_when": {
+                "ru": "Ребёнок участвует в игре 2–3 минуты.",
+                "en": "The child takes part in play for 2–3 minutes."
+              },
+              "diary_skill_ids": [
+                "5.motor.2"
+              ],
+              "source": {
+                "ru": "Янушко Е. А. «Игры с аутичным ребёнком»",
+                "en": "Yanushko E. A. «Games with an autistic child»"
+              },
               "digitizable": "low",
               "status": "later",
               "note": "нужны реальные материалы и родитель",
@@ -2714,8 +2860,14 @@
             },
             {
               "id": "pl_sensory_rock",
-              "title": "Ритмическое покачивание",
-              "goal": "Ребёнок успокаивается через ритмическое покачивание и удерживает контакт (Янушко; сенсорная интеграция).",
+              "title": {
+                "ru": "Ритмическое покачивание",
+                "en": "Rhythmic rocking"
+              },
+              "goal": {
+                "ru": "Ребёнок успокаивается через ритмическое покачивание и удерживает контакт (Янушко; сенсорная интеграция).",
+                "en": "The child calms through rhythmic rocking and keeps contact (Yanushko; sensory integration)."
+              },
               "engine": "parent",
               "stage": 5,
               "level": "L2",
@@ -2729,10 +2881,21 @@
                 "Покачивайтесь вместе в ритме.",
                 "Отслеживайте реакцию ребёнка."
               ],
-              "speech_support": "ритмичное «а-а-а»",
-              "next_when": "Ребёнок принимает покачивание без протеста.",
-              "diary_skill_ids": [],
-              "source": "Янушко Е. А. «Игры с аутичным ребёнком»",
+              "speech_support": {
+                "ru": "ритмичное «а-а-а»",
+                "en": "rhythmic «a-a-a»"
+              },
+              "next_when": {
+                "ru": "Ребёнок принимает покачивание без протеста.",
+                "en": "The child accepts rocking without protest."
+              },
+              "diary_skill_ids": [
+                "5.motor.3"
+              ],
+              "source": {
+                "ru": "Янушко Е. А. «Игры с аутичным ребёнком»",
+                "en": "Yanushko E. A. «Games with an autistic child»"
+              },
               "digitizable": "low",
               "status": "later",
               "note": "нужен родитель",
@@ -2743,12 +2906,18 @@
             },
             {
               "id": "pl_contact",
-              "title": "Контакт глаза-в-глаза",
-              "goal": "Ребёнок устанавливает зрительный и эмоциональный контакт как основу речевого подражания (Янушко).",
+              "title": {
+                "ru": "Контакт глаза-в-глаза",
+                "en": "Eye-to-eye contact"
+              },
+              "goal": {
+                "ru": "Ребёнок устанавливает зрительный и эмоциональный контакт как основу речевого подражания (Янушко).",
+                "en": "The child establishes visual and emotional contact as a basis for speech imitation (Yanushko)."
+              },
               "engine": "parent",
               "stage": 5,
               "level": "L2",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "яркая игрушка",
                 "зеркало"
@@ -2758,10 +2927,21 @@
                 "Привлеките внимание игрушкой/зеркалом.",
                 "Дождитесь взгляда и похвалите."
               ],
-              "speech_support": "зрительный контакт + слово",
-              "next_when": "Ребёнок удерживает взгляд 2–3 секунды.",
-              "diary_skill_ids": [],
-              "source": "Янушко Е. А. «Игры с аутичным ребёнком»",
+              "speech_support": {
+                "ru": "зрительный контакт + слово",
+                "en": "eye contact + word"
+              },
+              "next_when": {
+                "ru": "Ребёнок удерживает взгляд 2–3 секунды.",
+                "en": "The child holds gaze for 2–3 seconds."
+              },
+              "diary_skill_ids": [
+                "5.soc.1"
+              ],
+              "source": {
+                "ru": "Янушко Е. А. «Игры с аутичным ребёнком»",
+                "en": "Yanushko E. A. «Games with an autistic child»"
+              },
               "digitizable": "low",
               "status": "later",
               "note": "нужен родитель",
@@ -2830,7 +3010,7 @@
               "engine": "emotion_thermometer",
               "stage": 6,
               "level": "L2",
-              "area": "social",
+              "area": "soc",
               "materials": [],
               "steps": [
                 "Выберите, насколько сильная эмоция (1–5).",
@@ -2853,12 +3033,18 @@
             },
             {
               "id": "reg_emotion2",
-              "title": "Проживаем ситуацию вместе",
-              "goal": "Ребёнок вовлекается в совместное эмоциональное взаимодействие и преодолевает страх через совместное проживание ситуации (Никольская, Баенская, Либлинг).",
+              "title": {
+                "ru": "Проживаем ситуацию вместе",
+                "en": "Living the situation together"
+              },
+              "goal": {
+                "ru": "Ребёнок вовлекается в совместное эмоциональное взаимодействие и преодолевает страх через совместное проживание ситуации (Никольская, Баенская, Либлинг).",
+                "en": "The child engages in joint emotional interaction and overcomes fear through shared experiencing of a situation (Nikolskaya, Baenskaya, Libling)."
+              },
               "engine": "stories",
               "stage": 6,
               "level": "L2",
-              "area": "social",
+              "area": "soc",
               "materials": [
                 "картинки ситуации",
                 "любимая игрушка"
@@ -2868,10 +3054,22 @@
                 "Совместно проживите её в игре с картинками.",
                 "Обсудите чувства и найдите выход вместе."
               ],
-              "speech_support": "называние эмоций",
-              "next_when": "Ребёнок участвует в совместной игре без ухода.",
-              "diary_skill_ids": [],
-              "source": "Никольская О. С., Баенская Е. Р., Либлинг М. М. «Аутичный ребёнок. Пути помощи»",
+              "speech_support": {
+                "ru": "называние эмоций",
+                "en": "naming emotions"
+              },
+              "next_when": {
+                "ru": "Ребёнок участвует в совместной игре без ухода.",
+                "en": "The child takes part in joint play without withdrawal."
+              },
+              "diary_skill_ids": [
+                "5.soc.3",
+                "6.soc.1"
+              ],
+              "source": {
+                "ru": "Никольская О. С., Баенская Е. Р., Либлинг М. М. «Аутичный ребёнок. Пути помощи»",
+                "en": "Nikolskaya O. S., Baenskaya E. R., Libling M. M. «An autistic child. Ways of help»"
+              },
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
@@ -2880,12 +3078,18 @@
             },
             {
               "id": "reg_dialog",
-              "title": "Диалоговая речь: сначала/потом",
-              "goal": "Ребёнок переходит к диалоговой речи через визуальную опору «сначала/потом» (Никольская; TEACCH).",
+              "title": {
+                "ru": "Диалоговая речь: сначала/потом",
+                "en": "Dialogue speech: first/then"
+              },
+              "goal": {
+                "ru": "Ребёнок переходит к диалоговой речи через визуальную опору «сначала/потом» (Никольская; TEACCH).",
+                "en": "The child moves to dialogue speech using the visual support «first/then» (Nikolskaya; TEACCH)."
+              },
               "engine": "comm_table",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки «сначала/потом»",
                 "таблица коммуникации"
@@ -2895,10 +3099,22 @@
                 "Ребёнок выбирает символ в таблице.",
                 "Обсудите результат и похвалите."
               ],
-              "speech_support": "короткая фраза-ответ",
-              "next_when": "Ребёнок отвечает в диалоге из 2 реплик.",
-              "diary_skill_ids": [],
-              "source": "Никольская О. С.; TEACCH",
+              "speech_support": {
+                "ru": "короткая фраза-ответ",
+                "en": "short answer phrase"
+              },
+              "next_when": {
+                "ru": "Ребёнок отвечает в диалоге из 2 реплик.",
+                "en": "The child answers in a 2-exchange dialogue."
+              },
+              "diary_skill_ids": [
+                "5.comm.5",
+                "6.comm.2"
+              ],
+              "source": {
+                "ru": "Никольская О. С.; TEACCH",
+                "en": "Nikolskaya O. S.; TEACCH"
+              },
               "digitizable": "high",
               "status": "needs_review",
               "data_ref": {
@@ -2925,7 +3141,7 @@
               "engine": "math_count",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [],
               "steps": [
                 "Посчитайте предметы на экране.",
@@ -2969,7 +3185,7 @@
               "engine": "comm_table",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "таблица с 4–6 пиктограммами (еда, игрушка, помощь, стоп)",
                 "желанный предмет для мотивации"
@@ -3017,7 +3233,7 @@
               "engine": "letter",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточка с крупной печатной буквой",
                 "маркер или палец для обводки"
@@ -3057,7 +3273,7 @@
               "engine": "letter",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточка-образец с буквой",
                 "3–4 карточки с буквами для выбора"
@@ -3163,7 +3379,7 @@
               "engine": "assessment",
               "stage": 6,
               "level": "L3",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "набор карточек: животные, еда, транспорт, семья",
                 "таблички со словами и фразами",
@@ -3213,7 +3429,7 @@
               "engine": "progress_report",
               "stage": 6,
               "level": "L3",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "листы регистрации за несколько занятий",
                 "профиль навыков",
@@ -3263,7 +3479,7 @@
               "engine": "schema_builder",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки-символы: мама, папа, киса, спит, ест",
                 "полоса-схема на 2 клетки"
@@ -3304,7 +3520,7 @@
               "engine": "schema_builder",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки-символы: мальчик, надевает, шапку, мама, ест, кашу",
                 "полоса-схема на 3 клетки"
@@ -3364,7 +3580,7 @@
               "engine": "comm_book",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "книга-альбом с карточками",
                 "липучки",
@@ -3416,7 +3632,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "рабочий бланк с образцом",
                 "наклейки или маркер",
@@ -3510,7 +3726,7 @@
               "engine": "vbmmapp",
               "stage": 6,
               "level": "L3",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "протокол VB-MAPP",
                 "карточки и игрушки для проб",
@@ -3569,7 +3785,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3599,7 +3815,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3629,7 +3845,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3659,7 +3875,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3689,7 +3905,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3719,7 +3935,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3749,7 +3965,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3779,7 +3995,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3809,7 +4025,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3839,7 +4055,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3869,7 +4085,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3899,7 +4115,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3929,7 +4145,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3959,7 +4175,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -3989,7 +4205,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4019,7 +4235,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4049,7 +4265,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4079,7 +4295,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4109,7 +4325,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4139,7 +4355,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4169,7 +4385,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4199,7 +4415,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4229,7 +4445,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4259,7 +4475,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4289,7 +4505,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4319,7 +4535,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4349,7 +4565,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4379,7 +4595,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4409,7 +4625,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4439,7 +4655,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4469,7 +4685,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4499,7 +4715,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4529,7 +4745,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4559,7 +4775,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4589,7 +4805,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4619,7 +4835,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4649,7 +4865,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4679,7 +4895,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4709,7 +4925,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4739,7 +4955,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4769,7 +4985,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4799,7 +5015,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4829,7 +5045,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4859,7 +5075,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4889,7 +5105,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4919,7 +5135,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4949,7 +5165,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -4979,7 +5195,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5009,7 +5225,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5039,7 +5255,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5069,7 +5285,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5099,7 +5315,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5129,7 +5345,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5159,7 +5375,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5189,7 +5405,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5219,7 +5435,7 @@
               "engine": "worksheets",
               "stage": 6,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "бланк буквы"
               ],
@@ -5258,7 +5474,7 @@
               "engine": "alphabet",
               "stage": 5,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточки с буквами А, Б, В",
                 "картинки: арбуз, автобус, аист"
@@ -5298,7 +5514,7 @@
               "engine": "alphabet",
               "stage": 5,
               "level": "L2",
-              "area": "cognition",
+              "area": "cog",
               "materials": [
                 "карточки с буквами А, Б, В",
                 "картинки: арбуз, автобус, аист, бабочка"
@@ -5350,8 +5566,14 @@
           "lessons": [
             {
               "id": "mfya_vowels",
-              "title": "Распеваем гласные",
-              "goal": "Ребёнок пропевает гласные А-О-У-Ы-И-Э на одном дыхании (МФЯС, Новикова-Иванцова).",
+              "title": {
+                "ru": "Распеваем гласные",
+                "en": "Singing the vowels"
+              },
+              "goal": {
+                "ru": "Ребёнок пропевает гласные А-О-У-Ы-И-Э на одном дыхании (МФЯС, Новикова-Иванцова).",
+                "en": "The child sings the vowels A-O-U-Y-I-E on one breath (MFYA, Novikova-Ivantsova)."
+              },
               "engine": "articulation",
               "stage": 5,
               "level": "L2",
@@ -5365,10 +5587,21 @@
                 "Ребёнок повторяет и пропевает.",
                 "Удерживайте дыхание и пение."
               ],
-              "speech_support": "пропевание гласных",
-              "next_when": "Ребёнок пропевает 3–4 гласные.",
-              "diary_skill_ids": [],
-              "source": "Новикова-Иванцова Т. Н. МФЯС",
+              "speech_support": {
+                "ru": "пропевание гласных",
+                "en": "singing the vowels"
+              },
+              "next_when": {
+                "ru": "Ребёнок пропевает 3–4 гласные.",
+                "en": "The child sings 3–4 vowels."
+              },
+              "diary_skill_ids": [
+                "5.motor.4"
+              ],
+              "source": {
+                "ru": "Новикова-Иванцова Т. Н. МФЯС",
+                "en": "Novikova-Ivantsova T. N. MFYA"
+              },
               "digitizable": "mid",
               "status": "needs_review",
               "data_ref": {
@@ -5381,8 +5614,14 @@
             },
             {
               "id": "mfya_melody",
-              "title": "6 базовых мелодий",
-              "goal": "Ребёнок воспроизводит ритмико-мелодическую структуру 6 базовых мелодий (МФЯС).",
+              "title": {
+                "ru": "6 базовых мелодий",
+                "en": "6 base melodies"
+              },
+              "goal": {
+                "ru": "Ребёнок воспроизводит ритмико-мелодическую структуру 6 базовых мелодий (МФЯС).",
+                "en": "The child reproduces the rhythm-melodic structure of 6 base melodies (MFYA)."
+              },
               "engine": "logoritmika",
               "stage": 5,
               "level": "L2",
@@ -5396,10 +5635,21 @@
                 "Ребёнок повторяет движение и слог.",
                 "Переходите к следующей мелодии."
               ],
-              "speech_support": "ритм + слог",
-              "next_when": "Ребёнок повторяет 2–3 мелодии.",
-              "diary_skill_ids": [],
-              "source": "Новикова-Иванцова Т. Н. МФЯС",
+              "speech_support": {
+                "ru": "ритм + слог",
+                "en": "rhythm + syllable"
+              },
+              "next_when": {
+                "ru": "Ребёнок повторяет 2–3 мелодии.",
+                "en": "The child repeats 2–3 melodies."
+              },
+              "diary_skill_ids": [
+                "5.motor.5"
+              ],
+              "source": {
+                "ru": "Новикова-Иванцова Т. Н. МФЯС",
+                "en": "Novikova-Ivantsova T. N. MFYA"
+              },
               "digitizable": "low",
               "status": "later",
               "data_ref": {
@@ -5414,12 +5664,18 @@
             },
             {
               "id": "mfya_babble",
-              "title": "Лепет и звукоподражание",
-              "goal": "Ребёнок повторяет лепетные сочетания и звукоподражания (МФЯС).",
-              "engine": "parent",
+              "title": {
+                "ru": "Лепет и звукоподражание",
+                "en": "Babbling and sound imitation"
+              },
+              "goal": {
+                "ru": "Ребёнок повторяет лепетные сочетания и звукоподражания (МФЯС).",
+                "en": "The child repeats babbling combinations and sound imitations (MFYA)."
+              },
+              "engine": "words",
               "stage": 5,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "картинки животных",
                 "звукоподражания"
@@ -5429,24 +5685,46 @@
                 "Ребёнок повторяет лепет.",
                 "Хвалите за любую попытку."
               ],
-              "speech_support": "лепет + звук",
-              "next_when": "Ребёнок повторяет 3–4 звукоподражания.",
-              "diary_skill_ids": [],
-              "source": "Новикова-Иванцова Т. Н. МФЯС",
+              "speech_support": {
+                "ru": "лепет + звук",
+                "en": "babble + sound"
+              },
+              "next_when": {
+                "ru": "Ребёнок повторяет 3–4 звукоподражания.",
+                "en": "The child repeats 3–4 sound imitations."
+              },
+              "diary_skill_ids": [
+                "5.comm.1"
+              ],
+              "source": {
+                "ru": "Новикова-Иванцова Т. Н. МФЯС",
+                "en": "Novikova-Ivantsova T. N. MFYA"
+              },
               "digitizable": "low",
               "status": "needs_review",
               "refs": [
                 "ASD_NOVIKOVA_MFYA"
-              ]
+              ],
+              "data_ref": {
+                "game": "words",
+                "section": "animals",
+                "label": "Животные"
+              }
             },
             {
               "id": "mfya_sound2word",
-              "title": "От звука к слову",
-              "goal": "Ребёнок переходит от звукоподражания к первому слову (МФЯС).",
+              "title": {
+                "ru": "От звука к слову",
+                "en": "From sound to word"
+              },
+              "goal": {
+                "ru": "Ребёнок переходит от звукоподражания к первому слову (МФЯС).",
+                "en": "The child moves from sound imitation to the first word (MFYA)."
+              },
               "engine": "words",
               "stage": 6,
               "level": "L2",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки-картинки",
                 "первые слова"
@@ -5456,10 +5734,21 @@
                 "Ребёнок повторяет звук, затем слово.",
                 "Закрепляйте слово в игре."
               ],
-              "speech_support": "звук → слово",
-              "next_when": "Ребёнок называет 3–5 первых слов.",
-              "diary_skill_ids": [],
-              "source": "Новикова-Иванцова Т. Н. «От слова к фразе»",
+              "speech_support": {
+                "ru": "звук → слово",
+                "en": "sound → word"
+              },
+              "next_when": {
+                "ru": "Ребёнок называет 3–5 первых слов.",
+                "en": "The child names 3–5 first words."
+              },
+              "diary_skill_ids": [
+                "5.comm.2"
+              ],
+              "source": {
+                "ru": "Новикова-Иванцова Т. Н. «От слова к фразе»",
+                "en": "Novikova-Ivantsova T. N. «From word to phrase»"
+              },
               "digitizable": "high",
               "status": "needs_review",
               "data_ref": {
@@ -5473,12 +5762,18 @@
             },
             {
               "id": "mfya_word2phrase",
-              "title": "От слова к фразе",
-              "goal": "Ребёнок составляет фразу из 2 слов по МФЯС «От слова к фразе».",
+              "title": {
+                "ru": "От слова к фразе",
+                "en": "From word to phrase"
+              },
+              "goal": {
+                "ru": "Ребёнок составляет фразу из 2 слов по МФЯС «От слова к фразе».",
+                "en": "The child builds a 2-word phrase after MFYA «From word to phrase»."
+              },
               "engine": "phrase",
               "stage": 6,
               "level": "L3",
-              "area": "communication",
+              "area": "comm",
               "materials": [
                 "карточки слов",
                 "пиктограммы"
@@ -5488,10 +5783,21 @@
                 "Ребёнок называет слова и соединяет во фразу.",
                 "Произнесите фразу целиком."
               ],
-              "speech_support": "фраза из 2 слов",
-              "next_when": "Ребёнок составляет 3–4 фразы.",
-              "diary_skill_ids": [],
-              "source": "Новикова-Иванцова Т. Н. «От слова к фразе»",
+              "speech_support": {
+                "ru": "фраза из 2 слов",
+                "en": "2-word phrase"
+              },
+              "next_when": {
+                "ru": "Ребёнок составляет 3–4 фразы.",
+                "en": "The child builds 3–4 phrases."
+              },
+              "diary_skill_ids": [
+                "5.comm.3"
+              ],
+              "source": {
+                "ru": "Новикова-Иванцова Т. Н. «От слова к фразе»",
+                "en": "Novikova-Ivantsova T. N. «From word to phrase»"
+              },
               "digitizable": "high",
               "status": "needs_review",
               "data_ref": {
@@ -5532,6 +5838,11 @@
     "ASD_SONRISE": "Son-Rise",
     "ASD_NURIEVA": "Нуриева Л. Г. «Развитие речи у аутичных детей»",
     "ASD_NOVIKOVA_MFYA": "Новикова-Иванцова Т. Н. МФЯС «От шума к слову», «От слова к фразе»",
-    "ASD_YANUSHKO": "Янушко Е. А. «Игры с аутичным ребёнком»"
+    "ASD_YANUSHKO": "Янушко Е. А. «Игры с аутичным ребёнком»",
+    "SD_VOCAB": "Словарный запас: методика карточек",
+    "SD_MOTOR": "Мелкая моторика: пальчиковые игры",
+    "SD_FINGERPLAY": "Пальчиковые игры: развитие координации",
+    "SD_DIARY2018": "Дневник развития ребенка раннего возраста (2018)",
+    "SD_ZHIYANOVA2020": "Малыш с синдромом Дауна (2020, 5-е изд.)"
   }
 }
