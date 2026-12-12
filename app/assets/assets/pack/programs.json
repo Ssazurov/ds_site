@@ -49,7 +49,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -90,7 +91,8 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -140,7 +142,8 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -176,7 +179,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -223,7 +227,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -269,7 +274,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -321,7 +327,8 @@
               ],
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_LOGORITMIKA"
+                "SD_LOGORITMIKA",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -364,7 +371,8 @@
               ],
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -449,7 +457,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -483,7 +492,8 @@
               },
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 1
             },
@@ -518,7 +528,8 @@
               },
               "refs": [
                 "SD_ZHIYANOVA2015",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 2
             }
@@ -562,7 +573,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -596,7 +608,8 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -644,7 +657,8 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018"
+                "SD_ZAPUSK2018",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -675,7 +689,8 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018"
+                "SD_ZAPUSK2018",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -708,7 +723,8 @@
               },
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 1
             },
@@ -742,7 +758,8 @@
               },
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 2
             }
@@ -783,7 +800,8 @@
                 "game": "phrase"
               },
               "refs": [
-                "SD_ZAPUSK2018"
+                "SD_ZAPUSK2018",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -840,9 +858,10 @@
                 "Послушай слово.",
                 "Нажми на подходящую картинку."
               ],
-              "refs": [
-                "ASD_NURIEVA",
-                "SD_GLOBAL_READING"
+"refs": [
+                "SD_ZAPUSK2018",
+                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -871,7 +890,8 @@
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
-                "ASD_NURIEVA"
+                "ASD_NURIEVA",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -901,7 +921,8 @@
               "status": "needs_review",
               "refs": [
                 "ASD_NURIEVA",
-                "SD_GLOBAL_READING"
+                "SD_GLOBAL_READING",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -947,7 +968,8 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA"
+                "ASD_NURIEVA",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -985,7 +1007,8 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -1038,7 +1061,8 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA"
+                "ASD_NURIEVA",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1071,7 +1095,8 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1112,7 +1137,8 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_ZHIYANOVA2015",
-                "ASD_NURIEVA"
+                "ASD_NURIEVA",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 1
             }
@@ -1155,7 +1181,8 @@
               "refs": [
                 "SD_GLOBAL_READING",
                 "SD_RLI",
-                "SD_SEEANDLEARN"
+                "SD_SEEANDLEARN",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -1205,7 +1232,8 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO"
+                "SD_PICTO",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1238,7 +1266,8 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO"
+                "SD_PICTO",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1271,7 +1300,8 @@
               },
               "refs": [
                 "ASD_PECS",
-                "SD_MAKATON"
+                "SD_MAKATON",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 1
             },
@@ -1304,7 +1334,8 @@
               },
               "refs": [
                 "ASD_PECS",
-                "SD_PICTO"
+                "SD_PICTO",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 2
             },
@@ -1345,7 +1376,8 @@
               ],
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 3
             },
@@ -1385,7 +1417,8 @@
               ],
               "refs": [
                 "SD_MAKATON",
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ],
               "order": 4
             }
@@ -1429,7 +1462,8 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO"
+                "SD_PICTO",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -1472,7 +1506,8 @@
               "refs": [
                 "SD_MAKATON",
                 "ASD_PECS",
-                "SD_PICTO"
+                "SD_PICTO",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             }
           ]
@@ -1520,7 +1555,8 @@
                 "Получи предмет и похвалу."
               ],
               "refs": [
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1559,7 +1595,8 @@
                 "Получи предмет."
               ],
               "refs": [
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
@@ -1599,7 +1636,8 @@
                 "Выбери нужную карточку и обменяй её на предмет."
               ],
               "refs": [
-                "ASD_PECS"
+                "ASD_PECS",
+                "SD_ZHIYANOVA_COMM2020"
               ]
             },
             {
