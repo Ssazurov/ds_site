@@ -17,6 +17,11 @@ pm run publish:release), тест scripts/release-only.test.mjs. ADR-0018 доп
 
 > Записи до 2026-10-20: [docs/archive/current-status/CURRENT_STATUS-2026-09-19_2026-10-01.md](docs/archive/current-status/CURRENT_STATUS-2026-09-19_2026-10-01.md)
 
+## 2026-12-19 — фикс сборки Pages (вложенный `.pages-cache`)
+- Причина падения `pages build and deployment` (gh-pages `b417899`): в `_ds_app_site/.pages-cache/Ssazurov__ds_app_site` лежал вложенный git-клон, `publish-pages.mjs` скопировал его gitlink в gh-pages без `.gitmodules` → checkout Pages падал.
+- `scripts/publish-pages.mjs`: cwd привязан к корню ds_site; фильтр исключает `.pages-cache` и `.git` на любой глубине; guard на gitlink (код 160000) перед коммитом. `_ds_app_site/.pages-cache` удалён, gh-pages перепубликован.
+- Проверка: `node --check`, тесты release-only, `publish:pages --site-only`, Pages build success, `npm run clean:artifacts`.
+
 ## 2026-12-03 — #251: слои CSS и очистка артефактов (ADR-0028)
 - `app/globals.css` (307 строк) → точка входа с `@import` 13 слоёв `app/styles/*.css`; порядок правил сохранён дословно (проверено скриптом сравнения), дублей нет.
 - `scripts/clean-artifacts.mjs` (`npm run clean:artifacts`) удаляет `.pages-cache/`, `.next-static/`, `.next-check/`, `.next/` по whitelist; выполнено, освобождено ~1.1G.

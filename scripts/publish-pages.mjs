@@ -11,6 +11,7 @@ import os from "node:os";
 import path from "node:path";
 import { assertNoSecrets } from "./export-lib.mjs";
 
+const ROOT = path.resolve(import.meta.dirname, "..");
 const args = new Set(process.argv.slice(2));
 const OUT = ".next-static"; // при NEXT_DIST_DIR экспорт Next кладёт HTML прямо в distDir
 // :3002 (_ds_app_site, статика) -> origin этого репо (https://ssazurov.github.io/ds_site/);
@@ -18,8 +19,8 @@ const OUT = ".next-static"; // при NEXT_DIST_DIR экспорт Next клад
 const NEXT_REPO = process.env.NEXT_PAGES_REPO || "Ssazurov/ds_site_next";
 const BASE_PATH = "/" + NEXT_REPO.split("/")[1];
 const NEXT_REMOTE = process.env.NEXT_PAGES_REMOTE || `https://github.com/${NEXT_REPO}.git`;
-const APP_SITE_DIR = path.resolve(process.env.DS_APP_SITE_DIR || path.join("..", "..", "_ds_app_site"));
-const APP_SITE_SKIP = new Set([".git", ".gitignore", "download", "_build", "_fix.sh"]); // APK и служебное — не в Pages
+const APP_SITE_DIR = path.resolve(process.env.DS_APP_SITE_DIR || path.join(ROOT, "..", "..", "_ds_app_site"));
+const APP_SITE_SKIP = new Set([".git", ".gitignore", ".pages-cache", "download", "_build", "_fix.sh"]); // APK, кэши и служебное — не в Pages
 const BRANCH = "gh-pages";
 
 function run(cmd, argv, opts = {}) {
@@ -108,7 +109,7 @@ function pushRelease(remote, dstRel, body) {
 function releaseOnly() {
   pushRelease(NEXT_REMOTE, "data/releases.json", nextReleaseBody());
   const appRel = path.join(APP_SITE_DIR, "releases.json"); // :3002 — releases.json лежит в корне сайта
-  if (existsSync(appRel)) pushRelease(out("git", ["remote", "get-url", "origin"]), "releases.json", readFileSync(appRel, "utf-8"));
+  if (existsSync(appRel)) pushRelease(out("git", ["-C", ROOT, "remote", "get-url", "origin"]), "releases.json", readFileSync(appRel, "utf-8"));
   console.log("релиз опубликован (только releases.json)");
 }
 
@@ -124,16 +125,20 @@ function ensureRepo(repo) {
 function appSiteFilter(src) {
   const abs = path.resolve(src);
   if (abs === APP_SITE_DIR) return true;
-  const top = path.relative(APP_SITE_DIR, abs).split(path.sep)[0];
+  const rel = path.relative(APP_SITE_DIR, abs);
+  const parts = rel.split(path.sep);
+  const top = parts[0];
   const base = path.basename(abs);
-  return !APP_SITE_SKIP.has(top) && !base.endsWith(":Zone.Identifier") && !base.includes("копия");
+  // вложенные .git/.pages-cache превращаются в gitlink без .gitmodules и ломают checkout Pages
+  return !APP_SITE_SKIP.has(top) && !parts.includes(".git") && !parts.includes(".pages-cache")
+    && !base.endsWith(":Zone.Identifier") && !base.includes("копия");
 }
 
 // gh-pages через ПОСТОЯННЫЙ локальный клон (.pages-cache): файлы синхронизируются в клон, коммитится только
 // разница, обычный push. В сеть уходят лишь изменённые файлы (раньше — весь сайт заново, orphan + force).
 // Первый запуск после перехода скачивает текущую gh-pages один раз. Каждые SQUASH_AFTER коммитов история
 // схлопывается в один (force; объекты на GitHub уже есть, повторно почти ничего не передаётся).
-const CACHE_DIR = path.resolve(process.env.DS_PAGES_CACHE || ".pages-cache");
+const CACHE_DIR = path.resolve(ROOT, process.env.DS_PAGES_CACHE || ".pages-cache");
 const SQUASH_AFTER = Number(process.env.DS_PAGES_SQUASH || 30);
 
 function syncPush(dir, remote, filter, post) {
@@ -170,6 +175,9 @@ function syncPush(dir, remote, filter, post) {
     for (const e of readdirSync(clone)) if (e !== ".git") rmSync(path.join(clone, e), { recursive: true, force: true });
     cpSync(stage, clone, { recursive: true });
     git("add", "-A");
+    const links = out("git", ["-C", clone, "ls-files", "--stage"]).split("\n")
+      .filter((l) => l.startsWith("160000 "));
+    if (links.length) throw new Error(`в публикацию попали вложенные git-репозитории:\n${links.join("\n")}`);
     if (!out("git", ["-C", clone, "status", "--porcelain"])) return console.log(`${slug}: без изменений, ничего не отправлено`);
     git(...ident, "commit", "-q", "-m", `publish ${new Date().toISOString()}`);
     console.log(out("git", ["-C", clone, "show", "--stat", "--format=", "HEAD"]).split("\n").slice(-1)[0]);
@@ -242,7 +250,7 @@ function main() {
 
   // 2) :3002 (_ds_app_site) -> origin (ds_site)
   if (!existsSync(path.join(APP_SITE_DIR, "index.html"))) throw new Error(`Не найден _ds_app_site (${APP_SITE_DIR}); задайте DS_APP_SITE_DIR`);
-  const remote = out("git", ["remote", "get-url", "origin"]);
+  const remote = out("git", ["-C", ROOT, "remote", "get-url", "origin"]);
   const repo = remote.replace(/^.*github\.com[:/]/, "").replace(/\.git$/, "");
   // web-приложение в _ds_app_site собрано под /app/; на Pages (ds_site) оно живёт в /<repo>/app/
   const appBase = "/" + repo.split("/")[1];
