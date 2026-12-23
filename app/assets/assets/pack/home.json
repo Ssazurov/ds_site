@@ -1,0 +1,5387 @@
+{
+  "default_lang": "ru",
+  "hero": {
+    "id": "girl",
+    "title": {
+      "ru": "Девочка"
+    },
+    "image": "assets/pack/home/girl.webp",
+    "y": 0.95,
+    "height": 0.55,
+    "flip": true,
+    "outfits": {
+      "home": {
+        "title": {
+          "ru": "Дома"
+        },
+        "emoji": "👕",
+        "image": "assets/pack/home/outfit_home.webp"
+      },
+      "outdoor": {
+        "title": {
+          "ru": "На улицу"
+        },
+        "emoji": "🧥",
+        "image": "assets/pack/home/outfit_outdoor.webp"
+      },
+      "gingham": {
+        "title": {
+          "ru": "В клетку"
+        },
+        "emoji": "👘",
+        "image": "assets/pack/home/outfit_gingham.webp"
+      },
+      "sundress": {
+        "title": {
+          "ru": "Сарафан"
+        },
+        "emoji": "👗",
+        "image": "assets/pack/home/outfit_sundress.webp"
+      },
+      "pajamas": {
+        "title": {
+          "ru": "Пижама"
+        },
+        "emoji": "🌙",
+        "image": "assets/pack/home/outfit_pajamas.webp"
+      },
+      "pajamas_lilac": {
+        "title": {
+          "ru": "Пижама с зайцами"
+        },
+        "emoji": "🐰",
+        "image": "assets/pack/home/outfit_pajamas_lilac.webp"
+      },
+      "apron": {
+        "title": {
+          "ru": "Фартук"
+        },
+        "emoji": "👩‍🍳",
+        "image": "assets/pack/home/outfit_apron.webp"
+      },
+      "gardener": {
+        "title": {
+          "ru": "Садовник"
+        },
+        "emoji": "🌱",
+        "image": "assets/pack/home/outfit_gardener.webp"
+      },
+      "cleaner": {
+        "title": {
+          "ru": "Уборщица"
+        },
+        "emoji": "🧹",
+        "image": "assets/pack/home/outfit_cleaner.webp"
+      }
+    },
+    "aspect": 1.0
+  },
+  "locations": [
+    {
+      "id": "bedroom",
+      "title": {
+        "ru": "Спальня"
+      },
+      "background": "assets/pack/home/bedroom.webp",
+      "walk": {
+        "y0": 0.92,
+        "y1": 0.95
+      },
+      "prev": "basement",
+      "next": "living_room",
+      "items": [
+        {
+          "id": "bed",
+          "title": {
+            "ru": "Кровать"
+          },
+          "x": 0.23,
+          "y": 0.68,
+          "w": 0.38,
+          "h": 0.35,
+          "states": {
+            "sleep": {
+              "emoji": "💤"
+            },
+            "awake": {
+              "emoji": ""
+            },
+            "made": {
+              "emoji": "✨"
+            }
+          },
+          "actions": [
+            {
+              "id": "sleep",
+              "title": {
+                "ru": "Спать"
+              },
+              "say": {
+                "ru": "Девочка ложится спать. Добрых снов!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😴"
+                },
+                {
+                  "type": "state",
+                  "item": "bed",
+                  "value": "sleep"
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 30
+                }
+              ]
+            },
+            {
+              "id": "wake",
+              "title": {
+                "ru": "Проснуться"
+              },
+              "say": {
+                "ru": "Девочка просыпается бодрой"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "state",
+                  "item": "bed",
+                  "value": "awake"
+                }
+              ]
+            },
+            {
+              "id": "make_bed",
+              "title": {
+                "ru": "Заправить постель"
+              },
+              "say": {
+                "ru": "Постель заправлена аккуратно!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bed",
+                  "value": "made"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "toys",
+          "title": {
+            "ru": "Игрушки"
+          },
+          "x": 0.54,
+          "y": 0.685,
+          "w": 0.095,
+          "h": 0.22,
+          "states": {
+            "play": {
+              "emoji": "🧸"
+            },
+            "tidy": {
+              "emoji": ""
+            },
+            "scattered": {
+              "emoji": "🧩"
+            }
+          },
+          "actions": [
+            {
+              "id": "play",
+              "title": {
+                "ru": "Играть"
+              },
+              "say": {
+                "ru": "Девочка играет с мишкой"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "collect",
+                  "value": "🧸"
+                },
+                {
+                  "type": "state",
+                  "item": "toys",
+                  "value": "play"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "tidy",
+              "title": {
+                "ru": "Убрать игрушки"
+              },
+              "say": {
+                "ru": "Игрушки убраны в коробку"
+              },
+              "do": [
+                {
+                  "type": "drop"
+                },
+                {
+                  "type": "state",
+                  "item": "toys",
+                  "value": "tidy"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 3
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "scatter",
+              "title": {
+                "ru": "Разбросать"
+              },
+              "say": {
+                "ru": "Игрушки разбросаны по комнате"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "toys",
+                  "value": "scattered"
+                }
+              ]
+            },
+            {
+              "id": "toy_tea_party",
+              "title": {
+                "ru": "Чайная вечеринка"
+              },
+              "say": {
+                "ru": "Игрушки устраивают чаепитие!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🫖"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "imagination",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "toy_doctor",
+              "title": {
+                "ru": "Врач для игрушек"
+              },
+              "say": {
+                "ru": "Девочка лечит мишку"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🩺"
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "imagination",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wardrobe",
+          "title": {
+            "ru": "Шкаф с одеждой"
+          },
+          "x": 0.71,
+          "y": 0.48,
+          "w": 0.18,
+          "h": 0.65,
+          "actions": [
+            {
+              "id": "cycle",
+              "title": {
+                "ru": "Переодеться"
+              },
+              "say": {
+                "ru": "Девочка переодевается"
+              },
+              "do": [
+                {
+                  "type": "outfit",
+                  "value": "next"
+                }
+              ]
+            },
+            {
+              "id": "choose_outfit",
+              "title": {
+                "ru": "Выбрать наряд"
+              },
+              "say": {
+                "ru": "Какой наряд надеть?"
+              },
+              "do": [
+                {
+                  "type": "outfit_picker"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flowers",
+          "title": {
+            "ru": "Цветок на окне"
+          },
+          "x": 0.38,
+          "y": 0.42,
+          "w": 0.075,
+          "h": 0.09,
+          "states": {
+            "watered": {
+              "emoji": "💧"
+            },
+            "dry": {
+              "emoji": ""
+            },
+            "blooming": {
+              "emoji": "🌸"
+            }
+          },
+          "actions": [
+            {
+              "id": "water",
+              "title": {
+                "ru": "Полить"
+              },
+              "say": {
+                "ru": "Цветок поливают"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "flowers",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "smell",
+              "title": {
+                "ru": "Понюхать"
+              },
+              "say": {
+                "ru": "Как пахнет цветок"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😌"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "floor_lamp",
+          "title": {
+            "ru": "Торшер"
+          },
+          "x": 0.23,
+          "y": 0.45,
+          "w": 0.046,
+          "h": 0.221,
+          "states": {
+            "on": {
+              "emoji": "💡"
+            },
+            "off": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "on",
+              "title": {
+                "ru": "Включить"
+              },
+              "say": {
+                "ru": "Свет включили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "floor_lamp",
+                  "value": "on"
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Выключить"
+              },
+              "say": {
+                "ru": "Свет выключили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "floor_lamp",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rug",
+          "title": {
+            "ru": "Коврик"
+          },
+          "x": 0.51,
+          "y": 0.885,
+          "w": 0.47,
+          "h": 0.19,
+          "states": {
+            "clean": {
+              "emoji": "✨"
+            },
+            "dusty": {
+              "emoji": "🌫️"
+            }
+          },
+          "actions": [
+            {
+              "id": "jump",
+              "title": {
+                "ru": "Прыгать"
+              },
+              "say": {
+                "ru": "Девочка прыгает на коврике"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😄"
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": -5
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "vacuum",
+              "title": {
+                "ru": "Пылесосить"
+              },
+              "say": {
+                "ru": "Коврик чистый!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "rug",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_door",
+          "title": {
+            "ru": "Дверь в гостиную"
+          },
+          "x": 0.9,
+          "y": 0.455,
+          "w": 0.095,
+          "h": 0.74,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В гостиную"
+              },
+              "say": {
+                "ru": "Девочка идёт в гостиную"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "living_room"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "customization": [
+        {
+          "id": "warm",
+          "title": {
+            "ru": "Тёплый"
+          },
+          "emoji": "🏠",
+          "cost": 0
+        },
+        {
+          "id": "blue",
+          "title": {
+            "ru": "Голубой"
+          },
+          "emoji": "💙",
+          "tint": "#90CAF9",
+          "cost": 50
+        },
+        {
+          "id": "green",
+          "title": {
+            "ru": "Зелёный"
+          },
+          "emoji": "💚",
+          "tint": "#A5D6A7",
+          "cost": 75
+        },
+        {
+          "id": "night",
+          "title": {
+            "ru": "Ночной"
+          },
+          "emoji": "🌙",
+          "tint": "#7986CB",
+          "cost": 100
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "balcony",
+      "title": {
+        "ru": "Балкон"
+      },
+      "background": "assets/pack/home/balcony.webp",
+      "walk": {
+        "y0": 0.92,
+        "y1": 0.92
+      },
+      "prev": "attic",
+      "next": "basement",
+      "locked": true,
+      "unlock": {
+        "level": 5
+      },
+      "items": [
+        {
+          "id": "plants",
+          "title": {
+            "ru": "Растения на балконе"
+          },
+          "x": 0.28,
+          "y": 0.5,
+          "w": 0.2,
+          "h": 0.3,
+          "states": {
+            "watered": {
+              "emoji": "💧"
+            },
+            "dry": {
+              "emoji": ""
+            },
+            "blooming": {
+              "emoji": "🌸"
+            }
+          },
+          "actions": [
+            {
+              "id": "water",
+              "title": {
+                "ru": "Полить"
+              },
+              "say": {
+                "ru": "Растения политы"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "plants",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chair",
+          "title": {
+            "ru": "Стульчик"
+          },
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.15,
+          "h": 0.2,
+          "actions": [
+            {
+              "id": "sit",
+              "title": {
+                "ru": "Посидеть"
+              },
+              "say": {
+                "ru": "Девочка сидит на балконе"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😌"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_attic",
+          "title": {
+            "ru": "На чердак"
+          },
+          "x": 0.13,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "На чердак"
+              },
+              "say": {
+                "ru": "Девочка идёт на чердак"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "attic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_basement",
+          "title": {
+            "ru": "В подвал"
+          },
+          "x": 0.92,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В подвал"
+              },
+              "say": {
+                "ru": "Девочка спускается в подвал"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "basement"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "customization": [
+        {
+          "id": "default",
+          "title": {
+            "ru": "Стандарт"
+          },
+          "emoji": "🌿",
+          "cost": 0
+        },
+        {
+          "id": "garden",
+          "title": {
+            "ru": "Садик"
+          },
+          "emoji": "🌸",
+          "tint": "#F8BBD0",
+          "cost": 50
+        },
+        {
+          "id": "relax",
+          "title": {
+            "ru": "Релакс"
+          },
+          "emoji": "🪑",
+          "tint": "#CE93D8",
+          "cost": 75
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "living_room",
+      "title": {
+        "ru": "Гостиная"
+      },
+      "background": "assets/pack/home/living_room.webp",
+      "walk": {
+        "y0": 0.93,
+        "y1": 0.93
+      },
+      "prev": "bedroom",
+      "next": "kitchen",
+      "items": [
+        {
+          "id": "sofa",
+          "title": {
+            "ru": "Диван"
+          },
+          "x": 0.3,
+          "y": 0.7,
+          "w": 0.3,
+          "h": 0.3,
+          "states": {
+            "relax": {
+              "emoji": "🛋️"
+            },
+            "read": {
+              "emoji": "📖"
+            },
+            "clean": {
+              "emoji": "✨"
+            }
+          },
+          "actions": [
+            {
+              "id": "sit",
+              "title": {
+                "ru": "Сесть отдохнуть"
+              },
+              "say": {
+                "ru": "Девочка отдыхает на диване"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😌"
+                },
+                {
+                  "type": "state",
+                  "item": "sofa",
+                  "value": "relax"
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "read",
+              "title": {
+                "ru": "Читать книгу"
+              },
+              "say": {
+                "ru": "Девочка читает сказку"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "📖"
+                },
+                {
+                  "type": "state",
+                  "item": "sofa",
+                  "value": "read"
+                },
+                {
+                  "type": "resource",
+                  "resource": "knowledge",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "imagination",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "clean_sofa",
+              "title": {
+                "ru": "Убрать диван"
+              },
+              "say": {
+                "ru": "Диван чистый и уютный"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "sofa",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tv",
+          "title": {
+            "ru": "Телевизор"
+          },
+          "x": 0.61,
+          "y": 0.38,
+          "w": 0.2,
+          "h": 0.2,
+          "states": {
+            "on": {
+              "emoji": "📺"
+            },
+            "off": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "watch_cartoon",
+              "title": {
+                "ru": "Смотреть мультик"
+              },
+              "say": {
+                "ru": "Девочка смотрит мультик"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "tv",
+                  "value": "on"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": -5
+                }
+              ]
+            },
+            {
+              "id": "turn_off",
+              "title": {
+                "ru": "Выключить"
+              },
+              "say": {
+                "ru": "Телевизор выключен"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "tv",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bookshelf",
+          "title": {
+            "ru": "Книжная полка"
+          },
+          "x": 0.77,
+          "y": 0.48,
+          "w": 0.15,
+          "h": 0.5,
+          "states": {
+            "organized": {
+              "emoji": "📚"
+            },
+            "messy": {
+              "emoji": "📕"
+            }
+          },
+          "actions": [
+            {
+              "id": "take_book",
+              "title": {
+                "ru": "Взять книгу"
+              },
+              "say": {
+                "ru": "Девочка берет книгу"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "📖"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                }
+              ]
+            },
+            {
+              "id": "organize",
+              "title": {
+                "ru": "Расставить книги"
+              },
+              "say": {
+                "ru": "Книги расставлены по порядку"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bookshelf",
+                  "value": "organized"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plant_large",
+          "title": {
+            "ru": "Большой цветок"
+          },
+          "x": 0.05,
+          "y": 0.6,
+          "w": 0.1,
+          "h": 0.3,
+          "states": {
+            "watered": {
+              "emoji": "💧"
+            },
+            "dry": {
+              "emoji": ""
+            },
+            "blooming": {
+              "emoji": "🌺"
+            }
+          },
+          "actions": [
+            {
+              "id": "water",
+              "title": {
+                "ru": "Полить"
+              },
+              "say": {
+                "ru": "Большой цветок полит"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "plant_large",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_kitchen",
+          "title": {
+            "ru": "На кухню"
+          },
+          "x": 0.92,
+          "y": 0.45,
+          "w": 0.1,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "На кухню"
+              },
+              "say": {
+                "ru": "Девочка идёт на кухню"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "kitchen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_bedroom",
+          "title": {
+            "ru": "В спальню"
+          },
+          "x": 0.12,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В спальню"
+              },
+              "say": {
+                "ru": "Девочка возвращается в спальню"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "bedroom"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "kitchen",
+      "title": {
+        "ru": "Кухня"
+      },
+      "background": "assets/pack/home/kitchen.webp",
+      "walk": {
+        "y0": 0.93,
+        "y1": 0.93
+      },
+      "prev": "living_room",
+      "next": "hallway",
+      "items": [
+        {
+          "id": "sink",
+          "title": {
+            "ru": "Раковина"
+          },
+          "x": 0.2,
+          "y": 0.55,
+          "w": 0.23,
+          "h": 0.23,
+          "states": {
+            "water": {
+              "emoji": "💧"
+            },
+            "off": {
+              "emoji": ""
+            },
+            "bubbles": {
+              "emoji": "🫧"
+            }
+          },
+          "actions": [
+            {
+              "id": "wash_hands",
+              "title": {
+                "ru": "Мыть руки"
+              },
+              "say": {
+                "ru": "Девочка моет руки с мылом"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🧼"
+                },
+                {
+                  "type": "state",
+                  "item": "sink",
+                  "value": "water"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 20
+                }
+              ]
+            },
+            {
+              "id": "wash_dishes",
+              "title": {
+                "ru": "Помыть посуду"
+              },
+              "say": {
+                "ru": "Посуда блестит от чистоты!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "✨"
+                },
+                {
+                  "type": "state",
+                  "item": "sink",
+                  "value": "bubbles"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Выключить воду"
+              },
+              "say": {
+                "ru": "Воду выключили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "sink",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fridge",
+          "title": {
+            "ru": "Холодильник"
+          },
+          "x": 0.892,
+          "y": 0.575,
+          "w": 0.164,
+          "h": 0.76,
+          "states": {
+            "open": {
+              "emoji": "🚪"
+            },
+            "closed": {
+              "emoji": ""
+            },
+            "full": {
+              "emoji": "🥛"
+            },
+            "empty": {
+              "emoji": "🕳️"
+            }
+          },
+          "actions": [
+            {
+              "id": "open",
+              "title": {
+                "ru": "Открыть"
+              },
+              "say": {
+                "ru": "В холодильнике много вкусного"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "fridge",
+                  "value": "open"
+                }
+              ]
+            },
+            {
+              "id": "apple",
+              "title": {
+                "ru": "Взять яблоко"
+              },
+              "say": {
+                "ru": "Девочка взяла сочное яблоко"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "🍎"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "health",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "milk",
+              "title": {
+                "ru": "Взять молоко"
+              },
+              "say": {
+                "ru": "Девочка взяла молоко"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "🥛"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "health",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "vegetables",
+              "title": {
+                "ru": "Взять овощи"
+              },
+              "say": {
+                "ru": "Девочка взяла овощи для супа"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "🥕"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "cooking_ingredients",
+                  "delta": 3
+                }
+              ]
+            },
+            {
+              "id": "close",
+              "title": {
+                "ru": "Закрыть"
+              },
+              "say": {
+                "ru": "Холодильник закрыли"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "fridge",
+                  "value": "closed"
+                }
+              ]
+            },
+            {
+              "id": "restock",
+              "title": {
+                "ru": "Заполнить холодильник"
+              },
+              "say": {
+                "ru": "Холодильник полный вкусностей!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "fridge",
+                  "value": "full"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -20
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stove",
+          "title": {
+            "ru": "Плита"
+          },
+          "x": 0.28,
+          "y": 0.62,
+          "w": 0.25,
+          "h": 0.25,
+          "states": {
+            "off": {
+              "emoji": ""
+            },
+            "cooking": {
+              "emoji": "🍳"
+            },
+            "hot": {
+              "emoji": "🔥"
+            }
+          },
+          "actions": [
+            {
+              "id": "cook_soup",
+              "title": {
+                "ru": "Сварить суп"
+              },
+              "say": {
+                "ru": "Девочка варит вкусный суп!"
+              },
+              "require": {
+                "cooking_ingredients": 3
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "stove",
+                  "value": "cooking"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🍲"
+                },
+                {
+                  "type": "resource",
+                  "resource": "cooking_ingredients",
+                  "delta": -3
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "fry_egg",
+              "title": {
+                "ru": "Обжарить яичницу"
+              },
+              "say": {
+                "ru": "Вкусная яичница готова!"
+              },
+              "require": {
+                "food": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "stove",
+                  "value": "cooking"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🍳"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 0
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "bake_cookies",
+              "title": {
+                "ru": "Испечь печенье"
+              },
+              "say": {
+                "ru": "Пахнет вкусным печеньем!"
+              },
+              "require": {
+                "food": 2
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "stove",
+                  "value": "cooking"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🍪"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "turn_off",
+              "title": {
+                "ru": "Выключить плиту"
+              },
+              "say": {
+                "ru": "Плита выключена"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "stove",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "table",
+          "title": {
+            "ru": "Стол"
+          },
+          "x": 0.5,
+          "y": 0.72,
+          "w": 0.269,
+          "h": 0.365,
+          "states": {
+            "set": {
+              "emoji": "🍽️"
+            },
+            "empty": {
+              "emoji": ""
+            },
+            "dirty": {
+              "emoji": "🍽️💦"
+            }
+          },
+          "actions": [
+            {
+              "id": "tea",
+              "title": {
+                "ru": "Пить чай"
+              },
+              "say": {
+                "ru": "Девочка пьёт вкусный чай"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "🍵"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "eat_soup",
+              "title": {
+                "ru": "Есть суп"
+              },
+              "say": {
+                "ru": "Суп очень вкусный!"
+              },
+              "require": {
+                "food": 1
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😋"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "health",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "set_table",
+              "title": {
+                "ru": "Накрыть на стол"
+              },
+              "say": {
+                "ru": "Стол накрыт красиво"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "table",
+                  "value": "set"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "clear_table",
+              "title": {
+                "ru": "Убрать со стола"
+              },
+              "say": {
+                "ru": "Стол свободен"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "table",
+                  "value": "empty"
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flowers",
+          "title": {
+            "ru": "Цветы на окне"
+          },
+          "x": 0.448,
+          "y": 0.488,
+          "w": 0.154,
+          "h": 0.117,
+          "states": {
+            "watered": {
+              "emoji": "💧"
+            },
+            "dry": {
+              "emoji": ""
+            },
+            "blooming": {
+              "emoji": "🌸"
+            }
+          },
+          "actions": [
+            {
+              "id": "water",
+              "title": {
+                "ru": "Полить"
+              },
+              "say": {
+                "ru": "Цветы поливают"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "flowers",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pendant_lamp",
+          "title": {
+            "ru": "Люстра"
+          },
+          "x": 0.478,
+          "y": 0.2,
+          "w": 0.066,
+          "h": 0.15,
+          "states": {
+            "on": {
+              "emoji": "💡"
+            },
+            "off": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "on",
+              "title": {
+                "ru": "Включить"
+              },
+              "say": {
+                "ru": "Свет включили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pendant_lamp",
+                  "value": "on"
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Выключить"
+              },
+              "say": {
+                "ru": "Свет выключили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pendant_lamp",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_hallway",
+          "title": {
+            "ru": "В прихожую"
+          },
+          "x": 0.718,
+          "y": 0.488,
+          "w": 0.135,
+          "h": 0.716,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В прихожую"
+              },
+              "say": {
+                "ru": "Девочка идёт в прихожую"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "hallway"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_living",
+          "title": {
+            "ru": "В гостиную"
+          },
+          "x": 0.08,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В гостиную"
+              },
+              "say": {
+                "ru": "Девочка возвращается в гостиную"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "living_room"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "hallway",
+      "title": {
+        "ru": "Прихожая"
+      },
+      "background": "assets/pack/home/hallway.webp",
+      "walk": {
+        "y0": 0.94,
+        "y1": 0.93
+      },
+      "prev": "kitchen",
+      "next": "bathroom",
+      "items": [
+        {
+          "id": "mirror",
+          "title": {
+            "ru": "Зеркало"
+          },
+          "x": 0.106,
+          "y": 0.31,
+          "w": 0.1,
+          "h": 0.547,
+          "actions": [
+            {
+              "id": "look",
+              "title": {
+                "ru": "Посмотреть"
+              },
+              "say": {
+                "ru": "Девочка смотрит в зеркало"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                }
+              ]
+            },
+            {
+              "id": "fix_hair",
+              "title": {
+                "ru": "Уложить волосы"
+              },
+              "say": {
+                "ru": "Прическа готова!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "💇"
+                },
+                {
+                  "type": "resource",
+                  "resource": "style",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wall_lamp",
+          "title": {
+            "ru": "Бра"
+          },
+          "x": 0.228,
+          "y": 0.19,
+          "w": 0.032,
+          "h": 0.117,
+          "states": {
+            "on": {
+              "emoji": "💡"
+            },
+            "off": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "on",
+              "title": {
+                "ru": "Включить бра"
+              },
+              "say": {
+                "ru": "Бра включили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wall_lamp",
+                  "value": "on"
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Выключить"
+              },
+              "say": {
+                "ru": "Бра выключили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wall_lamp",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "light_switch",
+          "title": {
+            "ru": "Выключатель"
+          },
+          "x": 0.228,
+          "y": 0.394,
+          "w": 0.012,
+          "h": 0.058,
+          "actions": [
+            {
+              "id": "toggle",
+              "title": {
+                "ru": "Нажать"
+              },
+              "say": {
+                "ru": "Щёлк"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wall_lamp",
+                  "value": "on"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wardrobe",
+          "title": {
+            "ru": "Шкаф"
+          },
+          "x": 0.354,
+          "y": 0.478,
+          "w": 0.182,
+          "h": 0.787,
+          "states": {
+            "open": {
+              "emoji": "🚪"
+            },
+            "closed": {
+              "emoji": ""
+            },
+            "organized": {
+              "emoji": "👔"
+            }
+          },
+          "actions": [
+            {
+              "id": "open",
+              "title": {
+                "ru": "Открыть"
+              },
+              "say": {
+                "ru": "В шкафу одежда"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wardrobe",
+                  "value": "open"
+                }
+              ]
+            },
+            {
+              "id": "close",
+              "title": {
+                "ru": "Закрыть"
+              },
+              "say": {
+                "ru": "Шкаф закрыли"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wardrobe",
+                  "value": "closed"
+                }
+              ]
+            },
+            {
+              "id": "organize",
+              "title": {
+                "ru": "Расставить одежду"
+              },
+              "say": {
+                "ru": "Одежда аккуратно разложена"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "wardrobe",
+                  "value": "organized"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "outerwear",
+          "title": {
+            "ru": "Верхняя одежда"
+          },
+          "x": 0.51,
+          "y": 0.404,
+          "w": 0.182,
+          "h": 0.456,
+          "actions": [
+            {
+              "id": "dress",
+              "title": {
+                "ru": "Надеть куртку"
+              },
+              "say": {
+                "ru": "Девочка надела куртку"
+              },
+              "do": [
+                {
+                  "type": "outfit",
+                  "value": "outdoor"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                }
+              ]
+            },
+            {
+              "id": "undress",
+              "title": {
+                "ru": "Снять"
+              },
+              "say": {
+                "ru": "Девочка сняла куртку"
+              },
+              "do": [
+                {
+                  "type": "outfit",
+                  "value": "home"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shoes",
+          "title": {
+            "ru": "Обувь"
+          },
+          "x": 0.54,
+          "y": 0.78,
+          "w": 0.132,
+          "h": 0.11,
+          "states": {
+            "on": {
+              "emoji": "👟"
+            },
+            "off": {
+              "emoji": ""
+            },
+            "clean": {
+              "emoji": "✨👟"
+            },
+            "dirty": {
+              "emoji": "🌧️👟"
+            }
+          },
+          "actions": [
+            {
+              "id": "on",
+              "title": {
+                "ru": "Надеть обувь"
+              },
+              "say": {
+                "ru": "Девочка обулась"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "shoes",
+                  "value": "on"
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Снять обувь"
+              },
+              "say": {
+                "ru": "Девочка разулась"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "shoes",
+                  "value": "off"
+                }
+              ]
+            },
+            {
+              "id": "clean_shoes",
+              "title": {
+                "ru": "Почистить обувь"
+              },
+              "say": {
+                "ru": "Обувь блестит!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "shoes",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "doormat",
+          "title": {
+            "ru": "Коврик"
+          },
+          "x": 0.78,
+          "y": 0.915,
+          "w": 0.205,
+          "h": 0.111,
+          "states": {
+            "clean": {
+              "emoji": "✨"
+            },
+            "dirty": {
+              "emoji": "🌫️"
+            }
+          },
+          "actions": [
+            {
+              "id": "wipe",
+              "title": {
+                "ru": "Вытереть ноги"
+              },
+              "say": {
+                "ru": "Девочка вытерла ноги"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "state",
+                  "item": "doormat",
+                  "value": "clean"
+                }
+              ]
+            },
+            {
+              "id": "shake",
+              "title": {
+                "ru": "Встряхнуть коврик"
+              },
+              "say": {
+                "ru": "Коврик чистый"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "doormat",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 3
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_door",
+          "title": {
+            "ru": "Выходная дверь"
+          },
+          "x": 0.9,
+          "y": 0.46,
+          "w": 0.17,
+          "h": 0.8,
+          "actions": [
+            {
+              "id": "out",
+              "title": {
+                "ru": "Выйти на улицу"
+              },
+              "say": {
+                "ru": "Девочка выходит на улицу в сад"
+              },
+              "do": [
+                {
+                  "type": "outfit",
+                  "value": "outdoor"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😄"
+                },
+                {
+                  "type": "goto",
+                  "value": "garden"
+                }
+              ]
+            },
+            {
+              "id": "back",
+              "title": {
+                "ru": "Вернуться"
+              },
+              "say": {
+                "ru": "Девочка возвращается домой"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "kitchen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_bathroom",
+          "title": {
+            "ru": "В ванную"
+          },
+          "x": 0.02,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В ванную"
+              },
+              "say": {
+                "ru": "Девочка идёт в ванную"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "bathroom"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "basement",
+      "title": {
+        "ru": "Подвал"
+      },
+      "background": "assets/pack/home/basement.webp",
+      "walk": {
+        "y0": 0.92,
+        "y1": 0.92
+      },
+      "prev": "balcony",
+      "next": "bedroom",
+      "locked": true,
+      "unlock": {
+        "level": 3
+      },
+      "items": [
+        {
+          "id": "workbench",
+          "title": {
+            "ru": "Верстак"
+          },
+          "x": 0.27,
+          "y": 0.65,
+          "w": 0.2,
+          "h": 0.2,
+          "actions": [
+            {
+              "id": "craft",
+              "title": {
+                "ru": "Сделать поделку"
+              },
+              "say": {
+                "ru": "Девочка делает поделку"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🔨"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "imagination",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "storage",
+          "title": {
+            "ru": "Склад"
+          },
+          "x": 0.77,
+          "y": 0.6,
+          "w": 0.2,
+          "h": 0.3,
+          "states": {
+            "full": {
+              "emoji": "📦"
+            },
+            "empty": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "organize",
+              "title": {
+                "ru": "Расставить"
+              },
+              "say": {
+                "ru": "Всё на своих местах"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "storage",
+                  "value": "full"
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_balcony",
+          "title": {
+            "ru": "На балкон"
+          },
+          "x": 0.09,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "На балкон"
+              },
+              "say": {
+                "ru": "Девочка поднимается на балкон"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "balcony"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_bedroom",
+          "title": {
+            "ru": "В спальню"
+          },
+          "x": 0.66,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В спальню"
+              },
+              "say": {
+                "ru": "Девочка идёт в спальню"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "bedroom"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "customization": [
+        {
+          "id": "default",
+          "title": {
+            "ru": "Стандарт"
+          },
+          "emoji": "🔨",
+          "cost": 0
+        },
+        {
+          "id": "workshop",
+          "title": {
+            "ru": "Мастерская"
+          },
+          "emoji": "🛠️",
+          "tint": "#D7CCC8",
+          "cost": 50
+        },
+        {
+          "id": "storage",
+          "title": {
+            "ru": "Склад"
+          },
+          "emoji": "📦",
+          "tint": "#BCAAA4",
+          "cost": 75
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "bathroom",
+      "title": {
+        "ru": "Ванная"
+      },
+      "background": "assets/pack/home/bathroom.webp",
+      "walk": {
+        "y0": 0.95,
+        "y1": 0.95
+      },
+      "prev": "hallway",
+      "next": "garden",
+      "items": [
+        {
+          "id": "bathtub",
+          "title": {
+            "ru": "Ванна"
+          },
+          "x": 0.15,
+          "y": 0.72,
+          "w": 0.35,
+          "h": 0.35,
+          "states": {
+            "empty": {
+              "emoji": ""
+            },
+            "water": {
+              "emoji": "🛁"
+            },
+            "bubbles": {
+              "emoji": "🫧"
+            },
+            "clean": {
+              "emoji": "✨"
+            }
+          },
+          "actions": [
+            {
+              "id": "fill_water",
+              "title": {
+                "ru": "Набрать воду"
+              },
+              "say": {
+                "ru": "Ванна наполняется теплой водой"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bathtub",
+                  "value": "water"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -5
+                }
+              ]
+            },
+            {
+              "id": "add_bubbles",
+              "title": {
+                "ru": "Добавить пузыри"
+              },
+              "say": {
+                "ru": "Много ароматных пузырей!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bathtub",
+                  "value": "bubbles"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "bathe",
+              "title": {
+                "ru": "Покупаться"
+              },
+              "say": {
+                "ru": "Девочка моется в вanne"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🛁"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 30
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "drain",
+              "title": {
+                "ru": "Слить воду"
+              },
+              "say": {
+                "ru": "Вода ушла"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bathtub",
+                  "value": "empty"
+                }
+              ]
+            },
+            {
+              "id": "clean_tub",
+              "title": {
+                "ru": "Помыть ванну"
+              },
+              "say": {
+                "ru": "Ванна блестит!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "bathtub",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "toilet",
+          "title": {
+            "ru": "Унитаз"
+          },
+          "x": 0.65,
+          "y": 0.7,
+          "w": 0.15,
+          "h": 0.3,
+          "states": {
+            "clean": {
+              "emoji": "✨"
+            },
+            "used": {
+              "emoji": "💩"
+            }
+          },
+          "actions": [
+            {
+              "id": "use",
+              "title": {
+                "ru": "Сходить в туалет"
+              },
+              "say": {
+                "ru": "Девочка пошла в туалет"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😌"
+                },
+                {
+                  "type": "state",
+                  "item": "toilet",
+                  "value": "used"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 20
+                }
+              ]
+            },
+            {
+              "id": "flush",
+              "title": {
+                "ru": "Смыть"
+              },
+              "say": {
+                "ru": "Вода смыла всё"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "toilet",
+                  "value": "clean"
+                }
+              ]
+            },
+            {
+              "id": "clean_toilet",
+              "title": {
+                "ru": "Помыть унитаз"
+              },
+              "say": {
+                "ru": "Унитаз чистый!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "toilet",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sink_bath",
+          "title": {
+            "ru": "Раковина"
+          },
+          "x": 0.36,
+          "y": 0.55,
+          "w": 0.2,
+          "h": 0.2,
+          "states": {
+            "water": {
+              "emoji": "💧"
+            },
+            "off": {
+              "emoji": ""
+            },
+            "brush": {
+              "emoji": "🪥"
+            }
+          },
+          "actions": [
+            {
+              "id": "wash_face",
+              "title": {
+                "ru": "Умыться"
+              },
+              "say": {
+                "ru": "Девочка умывается"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "state",
+                  "item": "sink_bath",
+                  "value": "water"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "brush_teeth",
+              "title": {
+                "ru": "Чистить зубы"
+              },
+              "say": {
+                "ru": "Зубы чистые и белые!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "🦷"
+                },
+                {
+                  "type": "state",
+                  "item": "sink_bath",
+                  "value": "brush"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 25
+                },
+                {
+                  "type": "resource",
+                  "resource": "health",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "off",
+              "title": {
+                "ru": "Выключить воду"
+              },
+              "say": {
+                "ru": "Воду выключили"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "sink_bath",
+                  "value": "off"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laundry_basket",
+          "title": {
+            "ru": "Корзина для белья"
+          },
+          "x": 0.73,
+          "y": 0.75,
+          "w": 0.15,
+          "h": 0.25,
+          "states": {
+            "empty": {
+              "emoji": ""
+            },
+            "full": {
+              "emoji": "🧺"
+            },
+            "washing": {
+              "emoji": "🌀"
+            },
+            "clean": {
+              "emoji": "👕✨"
+            }
+          },
+          "actions": [
+            {
+              "id": "put_dirty",
+              "title": {
+                "ru": "Положить грязное"
+              },
+              "say": {
+                "ru": "Грязное бельё в корзину"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "laundry_basket",
+                  "value": "full"
+                }
+              ]
+            },
+            {
+              "id": "wash_clothes",
+              "title": {
+                "ru": "Постирать"
+              },
+              "say": {
+                "ru": "Стиральная машина работает"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "laundry_basket",
+                  "value": "washing"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -10
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -5
+                }
+              ]
+            },
+            {
+              "id": "hang_dry",
+              "title": {
+                "ru": "Повесить сушиться"
+              },
+              "say": {
+                "ru": "Бельё сушится на солнце"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "laundry_basket",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_hallway_bath",
+          "title": {
+            "ru": "В прихожую"
+          },
+          "x": 0.88,
+          "y": 0.45,
+          "w": 0.1,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В прихожую"
+              },
+              "say": {
+                "ru": "Девочка возвращается в прихожую"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "hallway"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "garden",
+      "title": {
+        "ru": "Сад"
+      },
+      "background": "assets/pack/home/garden.webp",
+      "walk": {
+        "y0": 0.9,
+        "y1": 0.9
+      },
+      "prev": "bathroom",
+      "next": "pet_area",
+      "items": [
+        {
+          "id": "garden_bed_1",
+          "title": {
+            "ru": "Грядка 1"
+          },
+          "x": 0.23,
+          "y": 0.7,
+          "w": 0.2,
+          "h": 0.2,
+          "states": {
+            "empty": {
+              "emoji": "🟤"
+            },
+            "planted": {
+              "emoji": "🌱"
+            },
+            "growing": {
+              "emoji": "🌿"
+            },
+            "ready": {
+              "emoji": "🥕"
+            },
+            "watered": {
+              "emoji": "💧🌱"
+            }
+          },
+          "actions": [
+            {
+              "id": "plant_carrot",
+              "title": {
+                "ru": "Посадить морковку"
+              },
+              "say": {
+                "ru": "Семена моркови посажены"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_1",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "plant_tomato",
+              "title": {
+                "ru": "Посадить помидор"
+              },
+              "say": {
+                "ru": "Рассада помидора в земле"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_1",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "plant_flowers",
+              "title": {
+                "ru": "Посадить цветы"
+              },
+              "say": {
+                "ru": "Цветочные семена посажены"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_1",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "beauty",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "water_bed",
+              "title": {
+                "ru": "Полить грядку"
+              },
+              "say": {
+                "ru": "Грядка полита"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_1",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "harvest",
+              "title": {
+                "ru": "Собрать урожай"
+              },
+              "say": {
+                "ru": "Урожай собран!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_1",
+                  "value": "empty"
+                },
+                {
+                  "type": "collect",
+                  "value": "🥕"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😄"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 3
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "garden_bed_2",
+          "title": {
+            "ru": "Грядка 2"
+          },
+          "x": 0.42,
+          "y": 0.7,
+          "w": 0.2,
+          "h": 0.2,
+          "states": {
+            "empty": {
+              "emoji": "🟤"
+            },
+            "planted": {
+              "emoji": "🌱"
+            },
+            "growing": {
+              "emoji": "🌿"
+            },
+            "ready": {
+              "emoji": "🍅"
+            },
+            "watered": {
+              "emoji": "💧🌱"
+            }
+          },
+          "actions": [
+            {
+              "id": "plant_carrot",
+              "title": {
+                "ru": "Посадить морковку"
+              },
+              "say": {
+                "ru": "Семена моркови посажены"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_2",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "plant_tomato",
+              "title": {
+                "ru": "Посадить помидор"
+              },
+              "say": {
+                "ru": "Рассада помидора в земле"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_2",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "plant_strawberry",
+              "title": {
+                "ru": "Посадить клубнику"
+              },
+              "say": {
+                "ru": "Клубника посажена"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_2",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "beauty",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "water_bed",
+              "title": {
+                "ru": "Полить грядку"
+              },
+              "say": {
+                "ru": "Грядка полита"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_2",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "harvest",
+              "title": {
+                "ru": "Собрать урожай"
+              },
+              "say": {
+                "ru": "Урожай собран!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_2",
+                  "value": "empty"
+                },
+                {
+                  "type": "collect",
+                  "value": "🍅"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😄"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 3
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "garden_bed_3",
+          "title": {
+            "ru": "Грядка 3"
+          },
+          "x": 0.62,
+          "y": 0.7,
+          "w": 0.2,
+          "h": 0.2,
+          "states": {
+            "empty": {
+              "emoji": "🟤"
+            },
+            "planted": {
+              "emoji": "🌱"
+            },
+            "growing": {
+              "emoji": "🌿"
+            },
+            "ready": {
+              "emoji": "🌻"
+            },
+            "watered": {
+              "emoji": "💧🌱"
+            }
+          },
+          "actions": [
+            {
+              "id": "plant_sunflower",
+              "title": {
+                "ru": "Посадить подсолнух"
+              },
+              "say": {
+                "ru": "Подсолнух растёт к солнцу"
+              },
+              "require": {
+                "seeds": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_3",
+                  "value": "planted"
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                },
+                {
+                  "type": "resource",
+                  "resource": "beauty",
+                  "delta": 20
+                }
+              ]
+            },
+            {
+              "id": "water_bed",
+              "title": {
+                "ru": "Полить грядку"
+              },
+              "say": {
+                "ru": "Грядка полита"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_3",
+                  "value": "watered"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -2
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "harvest",
+              "title": {
+                "ru": "Собрать цветы"
+              },
+              "say": {
+                "ru": "Красивые цветы для мамы!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "garden_bed_3",
+                  "value": "empty"
+                },
+                {
+                  "type": "collect",
+                  "value": "🌻"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😍"
+                },
+                {
+                  "type": "resource",
+                  "resource": "beauty",
+                  "delta": 30
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "watering_can",
+          "title": {
+            "ru": "Лейка"
+          },
+          "x": 0.68,
+          "y": 0.78,
+          "w": 0.08,
+          "h": 0.15,
+          "states": {
+            "full": {
+              "emoji": "💧"
+            },
+            "empty": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "fill",
+              "title": {
+                "ru": "Набрать воды"
+              },
+              "say": {
+                "ru": "Лейка полная воды"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "watering_can",
+                  "value": "full"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tool_shed",
+          "title": {
+            "ru": "Сарай с инструментами"
+          },
+          "x": 0.85,
+          "y": 0.5,
+          "w": 0.15,
+          "h": 0.3,
+          "states": {
+            "closed": {
+              "emoji": ""
+            },
+            "open": {
+              "emoji": "🔧"
+            }
+          },
+          "actions": [
+            {
+              "id": "open",
+              "title": {
+                "ru": "Открыть"
+              },
+              "say": {
+                "ru": "Инструменты готовы к работе"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "tool_shed",
+                  "value": "open"
+                }
+              ]
+            },
+            {
+              "id": "buy_seeds",
+              "title": {
+                "ru": "Купить семена"
+              },
+              "say": {
+                "ru": "Семена куплены!"
+              },
+              "do": [
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -10
+                },
+                {
+                  "type": "resource",
+                  "resource": "seeds",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "buy_water",
+              "title": {
+                "ru": "Купить воду"
+              },
+              "say": {
+                "ru": "Вода закуплена"
+              },
+              "do": [
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -5
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apple_tree",
+          "title": {
+            "ru": "Яблоня"
+          },
+          "x": 0.08,
+          "y": 0.3,
+          "w": 0.2,
+          "h": 0.35,
+          "states": {
+            "spring": {
+              "emoji": "🌸"
+            },
+            "summer": {
+              "emoji": "🍏"
+            },
+            "autumn": {
+              "emoji": "🍎"
+            },
+            "winter": {
+              "emoji": "🌳"
+            }
+          },
+          "actions": [
+            {
+              "id": "pick_apple",
+              "title": {
+                "ru": "Сорвать яблоко"
+              },
+              "say": {
+                "ru": "Сочное яблоко с дерева!"
+              },
+              "do": [
+                {
+                  "type": "collect",
+                  "value": "🍎"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😋"
+                },
+                {
+                  "type": "resource",
+                  "resource": "food",
+                  "delta": 2
+                },
+                {
+                  "type": "resource",
+                  "resource": "health",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_hallway_garden",
+          "title": {
+            "ru": "В дом"
+          },
+          "x": 0.02,
+          "y": 0.5,
+          "w": 0.08,
+          "h": 0.5,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В прихожую"
+              },
+              "say": {
+                "ru": "Девочка возвращается домой"
+              },
+              "do": [
+                {
+                  "type": "outfit",
+                  "value": "home"
+                },
+                {
+                  "type": "goto",
+                  "value": "hallway"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_pet",
+          "title": {
+            "ru": "К домику питомца"
+          },
+          "x": 0.9,
+          "y": 0.5,
+          "w": 0.08,
+          "h": 0.5,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "К питомцу"
+              },
+              "say": {
+                "ru": "Девочка идёт к своему питомцу"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "pet_area"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "pet_area",
+      "title": {
+        "ru": "Уголок питомца"
+      },
+      "background": "assets/pack/home/pet_area.webp",
+      "walk": {
+        "y0": 0.92,
+        "y1": 0.92
+      },
+      "prev": "garden",
+      "next": "attic",
+      "items": [
+        {
+          "id": "pet_dog",
+          "title": {
+            "ru": "Щенок"
+          },
+          "x": 0.39,
+          "y": 0.55,
+          "w": 0.2,
+          "h": 0.25,
+          "states": {
+            "happy": {
+              "emoji": "🐶"
+            },
+            "hungry": {
+              "emoji": "🐶🍖"
+            },
+            "sleepy": {
+              "emoji": "🐶💤"
+            },
+            "dirty": {
+              "emoji": "🐶💩"
+            },
+            "playful": {
+              "emoji": "🐶🎾"
+            },
+            "clean": {
+              "emoji": "🐶✨"
+            }
+          },
+          "actions": [
+            {
+              "id": "feed",
+              "title": {
+                "ru": "Покормить"
+              },
+              "say": {
+                "ru": "Щенок с аппетитом ест!"
+              },
+              "require": {
+                "pet_food": 1
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_dog",
+                  "value": "happy"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😋"
+                },
+                {
+                  "type": "resource",
+                  "resource": "pet_food",
+                  "delta": -1
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 20
+                }
+              ]
+            },
+            {
+              "id": "pet",
+              "title": {
+                "ru": "Погладить"
+              },
+              "say": {
+                "ru": "Щенок радостно виляет хвостом"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "❤️"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "play_fetch",
+              "title": {
+                "ru": "Играть в принеси"
+              },
+              "say": {
+                "ru": "Щенок приносит мячик!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_dog",
+                  "value": "playful"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🎾"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": -10
+                }
+              ]
+            },
+            {
+              "id": "walk",
+              "title": {
+                "ru": "Выгулять"
+              },
+              "say": {
+                "ru": "Прогулка была отличной!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_dog",
+                  "value": "happy"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🚶‍♀️🐶"
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 25
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": -15
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "bathe_pet",
+              "title": {
+                "ru": "Помыть щенка"
+              },
+              "say": {
+                "ru": "Щенок чистый и пушистый!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_dog",
+                  "value": "clean"
+                },
+                {
+                  "type": "emotion",
+                  "value": "🛁🐶"
+                },
+                {
+                  "type": "resource",
+                  "resource": "hygiene",
+                  "delta": 20
+                },
+                {
+                  "type": "resource",
+                  "resource": "care",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "put_to_sleep",
+              "title": {
+                "ru": "Уложить спать"
+              },
+              "say": {
+                "ru": "Щенок спит в своей корзинке"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_dog",
+                  "value": "sleepy"
+                },
+                {
+                  "type": "emotion",
+                  "value": "💤"
+                },
+                {
+                  "type": "resource",
+                  "resource": "energy",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_bowl",
+          "title": {
+            "ru": "Миска"
+          },
+          "x": 0.54,
+          "y": 0.75,
+          "w": 0.1,
+          "h": 0.1,
+          "states": {
+            "empty": {
+              "emoji": "🥣"
+            },
+            "food": {
+              "emoji": "🍖"
+            },
+            "water": {
+              "emoji": "💧"
+            }
+          },
+          "actions": [
+            {
+              "id": "fill_food",
+              "title": {
+                "ru": "Насыпать корм"
+              },
+              "say": {
+                "ru": "Миска полная вкусного корма"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_bowl",
+                  "value": "food"
+                },
+                {
+                  "type": "resource",
+                  "resource": "pet_food",
+                  "delta": -1
+                }
+              ]
+            },
+            {
+              "id": "fill_water",
+              "title": {
+                "ru": "Налить воды"
+              },
+              "say": {
+                "ru": "Свежая вода для питомца"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_bowl",
+                  "value": "water"
+                },
+                {
+                  "type": "resource",
+                  "resource": "water",
+                  "delta": -1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_bed",
+          "title": {
+            "ru": "Корзинка"
+          },
+          "x": 0.39,
+          "y": 0.7,
+          "w": 0.15,
+          "h": 0.15,
+          "states": {
+            "empty": {
+              "emoji": "🛏️"
+            },
+            "occupied": {
+              "emoji": "🐶💤"
+            },
+            "clean": {
+              "emoji": "✨🛏️"
+            }
+          },
+          "actions": [
+            {
+              "id": "clean_bed",
+              "title": {
+                "ru": "Пропылесосить корзинку"
+              },
+              "say": {
+                "ru": "Корзинка чистая"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_bed",
+                  "value": "clean"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_toys",
+          "title": {
+            "ru": "Игрушки питомца"
+          },
+          "x": 0.7,
+          "y": 0.78,
+          "w": 0.15,
+          "h": 0.15,
+          "states": {
+            "scattered": {
+              "emoji": "🎾🦴"
+            },
+            "tidy": {
+              "emoji": "📦"
+            }
+          },
+          "actions": [
+            {
+              "id": "play_toys",
+              "title": {
+                "ru": "Играть с игрушками"
+              },
+              "say": {
+                "ru": "Щенок играет с игрушками"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_toys",
+                  "value": "scattered"
+                },
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 15
+                }
+              ]
+            },
+            {
+              "id": "tidy_toys",
+              "title": {
+                "ru": "Убрать игрушки"
+              },
+              "say": {
+                "ru": "Игрушки в коробке"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_toys",
+                  "value": "tidy"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pet_shop",
+          "title": {
+            "ru": "Зоомагазин"
+          },
+          "x": 0.85,
+          "y": 0.5,
+          "w": 0.15,
+          "h": 0.25,
+          "states": {
+            "closed": {
+              "emoji": ""
+            },
+            "open": {
+              "emoji": "🏪"
+            }
+          },
+          "actions": [
+            {
+              "id": "open",
+              "title": {
+                "ru": "Открыть"
+              },
+              "say": {
+                "ru": "Добро пожаловать в зоомагазин!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "pet_shop",
+                  "value": "open"
+                }
+              ]
+            },
+            {
+              "id": "buy_food",
+              "title": {
+                "ru": "Купить корм"
+              },
+              "say": {
+                "ru": "Корм для питомца куплен!"
+              },
+              "do": [
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -15
+                },
+                {
+                  "type": "resource",
+                  "resource": "pet_food",
+                  "delta": 5
+                }
+              ]
+            },
+            {
+              "id": "buy_toy",
+              "title": {
+                "ru": "Купить игрушку"
+              },
+              "say": {
+                "ru": "Новая игрушка для питомца!"
+              },
+              "do": [
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": -20
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_garden_pet",
+          "title": {
+            "ru": "В сад"
+          },
+          "x": 0.02,
+          "y": 0.5,
+          "w": 0.08,
+          "h": 0.5,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В сад"
+              },
+              "say": {
+                "ru": "Девочка идёт в сад"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "garden"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    },
+    {
+      "id": "attic",
+      "title": {
+        "ru": "Чердак"
+      },
+      "background": "assets/pack/home/attic.webp",
+      "walk": {
+        "y0": 0.92,
+        "y1": 0.92
+      },
+      "prev": "pet_area",
+      "next": "balcony",
+      "locked": true,
+      "unlock": {
+        "days_played": 14,
+        "coins": 500,
+        "mode": "or"
+      },
+      "items": [
+        {
+          "id": "attic_toys",
+          "title": {
+            "ru": "Старые игрушки"
+          },
+          "x": 0.28,
+          "y": 0.68,
+          "w": 0.15,
+          "h": 0.2,
+          "states": {
+            "play": {
+              "emoji": "🧸"
+            },
+            "tidy": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "play",
+              "title": {
+                "ru": "Играть"
+              },
+              "say": {
+                "ru": "Девочка играет со старыми игрушками"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "😊"
+                },
+                {
+                  "type": "state",
+                  "item": "attic_toys",
+                  "value": "play"
+                },
+                {
+                  "type": "resource",
+                  "resource": "joy",
+                  "delta": 10
+                }
+              ]
+            },
+            {
+              "id": "tidy",
+              "title": {
+                "ru": "Убрать"
+              },
+              "say": {
+                "ru": "Игрушки убраны"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "attic_toys",
+                  "value": "tidy"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 5
+                },
+                {
+                  "type": "resource",
+                  "resource": "order",
+                  "delta": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chest",
+          "title": {
+            "ru": "Сундук"
+          },
+          "x": 0.5,
+          "y": 0.72,
+          "w": 0.15,
+          "h": 0.2,
+          "states": {
+            "open": {
+              "emoji": "📦"
+            },
+            "closed": {
+              "emoji": ""
+            }
+          },
+          "actions": [
+            {
+              "id": "open",
+              "title": {
+                "ru": "Открыть"
+              },
+              "say": {
+                "ru": "В сундуке сокровища!"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "chest",
+                  "value": "open"
+                },
+                {
+                  "type": "collect",
+                  "value": "💎"
+                },
+                {
+                  "type": "resource",
+                  "resource": "coins",
+                  "delta": 20
+                }
+              ]
+            },
+            {
+              "id": "close",
+              "title": {
+                "ru": "Закрыть"
+              },
+              "say": {
+                "ru": "Сундук закрыт"
+              },
+              "do": [
+                {
+                  "type": "state",
+                  "item": "chest",
+                  "value": "closed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "telescope",
+          "title": {
+            "ru": "Телескоп"
+          },
+          "x": 0.73,
+          "y": 0.55,
+          "w": 0.1,
+          "h": 0.3,
+          "actions": [
+            {
+              "id": "look_stars",
+              "title": {
+                "ru": "Рассмотреть звёзды"
+              },
+              "say": {
+                "ru": "Как красиво небо!"
+              },
+              "do": [
+                {
+                  "type": "emotion",
+                  "value": "✨"
+                },
+                {
+                  "type": "resource",
+                  "resource": "imagination",
+                  "delta": 15
+                },
+                {
+                  "type": "resource",
+                  "resource": "knowledge",
+                  "delta": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_pet_area",
+          "title": {
+            "ru": "В уголок питомца"
+          },
+          "x": 0.02,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "В уголок питомца"
+              },
+              "say": {
+                "ru": "Девочка спускается к питомцу"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "pet_area"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exit_balcony",
+          "title": {
+            "ru": "На балкон"
+          },
+          "x": 0.92,
+          "y": 0.45,
+          "w": 0.08,
+          "h": 0.7,
+          "actions": [
+            {
+              "id": "go",
+              "title": {
+                "ru": "На балкон"
+              },
+              "say": {
+                "ru": "Девочка идёт на балкон"
+              },
+              "do": [
+                {
+                  "type": "goto",
+                  "value": "balcony"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aspect": 2.6667
+    }
+  ],
+  "resources": {
+    "coins": {
+      "title": {
+        "ru": "Монетки"
+      },
+      "emoji": "💰",
+      "default": 50,
+      "max": 9999
+    },
+    "energy": {
+      "title": {
+        "ru": "Энергия"
+      },
+      "emoji": "⚡",
+      "default": 100,
+      "max": 100
+    },
+    "joy": {
+      "title": {
+        "ru": "Радость"
+      },
+      "emoji": "😊",
+      "default": 50,
+      "max": 100
+    },
+    "health": {
+      "title": {
+        "ru": "Здоровье"
+      },
+      "emoji": "❤️",
+      "default": 100,
+      "max": 100
+    },
+    "hygiene": {
+      "title": {
+        "ru": "Чистота"
+      },
+      "emoji": "🧼",
+      "default": 50,
+      "max": 100
+    },
+    "care": {
+      "title": {
+        "ru": "Забота"
+      },
+      "emoji": "🤲",
+      "default": 0,
+      "max": 9999
+    },
+    "order": {
+      "title": {
+        "ru": "Порядок"
+      },
+      "emoji": "✨",
+      "default": 0,
+      "max": 9999
+    },
+    "food": {
+      "title": {
+        "ru": "Еда"
+      },
+      "emoji": "🍎",
+      "default": 10,
+      "max": 9999
+    },
+    "water": {
+      "title": {
+        "ru": "Вода"
+      },
+      "emoji": "💧",
+      "default": 20,
+      "max": 9999
+    },
+    "seeds": {
+      "title": {
+        "ru": "Семена"
+      },
+      "emoji": "🌱",
+      "default": 5,
+      "max": 9999
+    },
+    "pet_food": {
+      "title": {
+        "ru": "Корм для питомца"
+      },
+      "emoji": "🍖",
+      "default": 5,
+      "max": 9999
+    },
+    "cooking_ingredients": {
+      "title": {
+        "ru": "Ингредиенты"
+      },
+      "emoji": "🥕",
+      "default": 0,
+      "max": 9999
+    },
+    "knowledge": {
+      "title": {
+        "ru": "Знания"
+      },
+      "emoji": "📚",
+      "default": 0,
+      "max": 9999
+    },
+    "imagination": {
+      "title": {
+        "ru": "Воображение"
+      },
+      "emoji": "💭",
+      "default": 0,
+      "max": 9999
+    },
+    "style": {
+      "title": {
+        "ru": "Стиль"
+      },
+      "emoji": "💇",
+      "default": 0,
+      "max": 9999
+    },
+    "beauty": {
+      "title": {
+        "ru": "Красота"
+      },
+      "emoji": "🌸",
+      "default": 0,
+      "max": 9999
+    }
+  },
+  "bonus_keys": {
+    "sleep_well": {
+      "title": {
+        "ru": "Сладкий сон"
+      },
+      "description": {
+        "ru": "Хорошо поспать в уютной кровати"
+      },
+      "key": [
+        [
+          "sleep"
+        ],
+        [
+          "make_bed"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/sleep_well.mp4"
+      ],
+      "reward": {
+        "coins": 5,
+        "joy": 5
+      }
+    },
+    "tidy_master": {
+      "title": {
+        "ru": "Мастер порядка"
+      },
+      "description": {
+        "ru": "Заправить постель и убрать игрушки"
+      },
+      "key": [
+        [
+          "make_bed"
+        ],
+        [
+          "tidy",
+          "tidy_toys"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/tidy_master.mp4"
+      ],
+      "reward": {
+        "coins": 10,
+        "order": 10
+      }
+    },
+    "play_time": {
+      "title": {
+        "ru": "Время игр"
+      },
+      "description": {
+        "ru": "Поиграть с игрушками"
+      },
+      "key": [
+        [
+          "play"
+        ],
+        [
+          "toy_tea_party"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/play_time.mp4"
+      ],
+      "reward": {
+        "joy": 10
+      }
+    },
+    "tea_party": {
+      "title": {
+        "ru": "Чайная вечеринка"
+      },
+      "description": {
+        "ru": "Устроить чаепитие для игрушек"
+      },
+      "key": [
+        [
+          "toy_tea_party"
+        ],
+        [
+          "toy_doctor"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/tea_party.mp4"
+      ],
+      "reward": {
+        "joy": 10,
+        "imagination": 5
+      }
+    },
+    "book_worm": {
+      "title": {
+        "ru": "Книжный червь"
+      },
+      "description": {
+        "ru": "Прочитать книгу на диване"
+      },
+      "key": [
+        [
+          "sit"
+        ],
+        [
+          "read"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/book_worm.mp4"
+      ],
+      "reward": {
+        "coins": 5,
+        "knowledge": 10
+      }
+    },
+    "clean_plates": {
+      "title": {
+        "ru": "Чистая посуда"
+      },
+      "description": {
+        "ru": "Помыть посуду на кухне"
+      },
+      "key": [
+        [
+          "wash_hands"
+        ],
+        [
+          "wash_dishes"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/clean_plates.mp4"
+      ],
+      "reward": {
+        "coins": 10,
+        "order": 10
+      }
+    },
+    "master_chef": {
+      "title": {
+        "ru": "Мастер-шеф"
+      },
+      "description": {
+        "ru": "Приготовить суп на плите"
+      },
+      "key": [
+        [
+          "vegetables"
+        ],
+        [
+          "cook_soup"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/master_chef.mp4"
+      ],
+      "reward": {
+        "coins": 15,
+        "joy": 5
+      }
+    },
+    "sweet_tooth": {
+      "title": {
+        "ru": "Сладкоежка"
+      },
+      "description": {
+        "ru": "Испечь печенье"
+      },
+      "key": [
+        [
+          "apple",
+          "milk",
+          "vegetables"
+        ],
+        [
+          "bake_cookies"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/sweet_tooth.mp4"
+      ],
+      "reward": {
+        "coins": 10,
+        "joy": 10
+      }
+    },
+    "splash_time": {
+      "title": {
+        "ru": "Время брызг"
+      },
+      "description": {
+        "ru": "Покупаться в ванне с пузырями"
+      },
+      "key": [
+        [
+          "fill_water"
+        ],
+        [
+          "bathe"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/splash_time.mp4"
+      ],
+      "reward": {
+        "hygiene": 10,
+        "joy": 5
+      }
+    },
+    "bright_smile": {
+      "title": {
+        "ru": "Светлая улыбка"
+      },
+      "description": {
+        "ru": "Почистить зубы"
+      },
+      "key": [
+        [
+          "wash_face"
+        ],
+        [
+          "brush_teeth"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/bright_smile.mp4"
+      ],
+      "reward": {
+        "hygiene": 10,
+        "health": 5
+      }
+    },
+    "laundry_day": {
+      "title": {
+        "ru": "День стирки"
+      },
+      "description": {
+        "ru": "Постирать и повесить бельё"
+      },
+      "key": [
+        [
+          "wash_clothes"
+        ],
+        [
+          "hang_dry"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/laundry_day.mp4"
+      ],
+      "reward": {
+        "coins": 10,
+        "order": 15
+      }
+    },
+    "green_thumb": {
+      "title": {
+        "ru": "Зелёный палец"
+      },
+      "description": {
+        "ru": "Вырастить и собрать урожай"
+      },
+      "key": [
+        [
+          "plant_carrot",
+          "plant_tomato",
+          "plant_flowers",
+          "plant_strawberry",
+          "plant_sunflower"
+        ],
+        [
+          "harvest"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/green_thumb.mp4"
+      ],
+      "reward": {
+        "coins": 15,
+        "care": 10
+      }
+    },
+    "flower_power": {
+      "title": {
+        "ru": "Цветочная сила"
+      },
+      "description": {
+        "ru": "Вырастить подсолнух"
+      },
+      "key": [
+        [
+          "plant_sunflower"
+        ],
+        [
+          "harvest"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/flower_power.mp4"
+      ],
+      "reward": {
+        "coins": 10,
+        "beauty": 10
+      }
+    },
+    "pet_care": {
+      "title": {
+        "ru": "Забота о питомце"
+      },
+      "description": {
+        "ru": "Покормить и погладить щенка"
+      },
+      "key": [
+        [
+          "feed"
+        ],
+        [
+          "pet"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/pet_care.mp4"
+      ],
+      "reward": {
+        "care": 15,
+        "joy": 5
+      }
+    },
+    "fetch_master": {
+      "title": {
+        "ru": "Мастер принеси"
+      },
+      "description": {
+        "ru": "Играть с щенком в принеси"
+      },
+      "key": [
+        [
+          "feed"
+        ],
+        [
+          "play_fetch"
+        ]
+      ],
+      "media": [
+        "games/home_bonus/fetch_master.mp4"
+      ],
+      "reward": {
+        "care": 10,
+        "joy": 10
+      }
+    }
+  },
+  "achievements": {
+    "first_sleep": {
+      "title": {
+        "ru": "Первый сон"
+      },
+      "description": {
+        "ru": "Положиться спать первый раз"
+      },
+      "reward": {
+        "coins": 10
+      },
+      "trigger": {
+        "actions": [
+          "sleep"
+        ],
+        "target": 1
+      },
+      "sticker": {
+        "emoji": "🌙",
+        "image": "games/home_img/sticker_sleep.png"
+      }
+    },
+    "first_meal": {
+      "title": {
+        "ru": "Первый ужин"
+      },
+      "description": {
+        "ru": "Приготовить и съесть еду"
+      },
+      "reward": {
+        "coins": 15
+      },
+      "trigger": {
+        "actions": [
+          "eat_soup",
+          "fry_egg",
+          "bake_cookies"
+        ],
+        "target": 1
+      },
+      "sticker": {
+        "emoji": "🍲",
+        "image": "games/home_img/sticker_meal.png"
+      }
+    },
+    "first_pet": {
+      "title": {
+        "ru": "Первый питомец"
+      },
+      "description": {
+        "ru": "Покормить щенка"
+      },
+      "reward": {
+        "coins": 20
+      },
+      "trigger": {
+        "actions": [
+          "feed"
+        ],
+        "target": 1
+      },
+      "sticker": {
+        "emoji": "🐶",
+        "image": "games/home_img/sticker_pet.png"
+      }
+    },
+    "first_harvest": {
+      "title": {
+        "ru": "Первый урожай"
+      },
+      "description": {
+        "ru": "Собрать урожай в саду"
+      },
+      "reward": {
+        "coins": 25
+      },
+      "trigger": {
+        "actions": [
+          "harvest"
+        ],
+        "target": 1
+      },
+      "sticker": {
+        "emoji": "🥕",
+        "image": "games/home_img/sticker_harvest.png"
+      }
+    },
+    "clean_master": {
+      "title": {
+        "ru": "Мастер чистоты"
+      },
+      "description": {
+        "ru": "Навести порядок во всех комнатах"
+      },
+      "reward": {
+        "coins": 50
+      },
+      "trigger": {
+        "actions": [
+          "make_bed",
+          "tidy",
+          "vacuum",
+          "clean_sofa",
+          "organize",
+          "wash_dishes",
+          "clean_tub",
+          "clean_toilet",
+          "hang_dry",
+          "clean_shoes",
+          "shake",
+          "tidy_toys"
+        ],
+        "target": 7,
+        "unique_locations": true
+      },
+      "sticker": {
+        "emoji": "✨",
+        "image": "games/home_img/sticker_clean.png"
+      }
+    },
+    "chef_hat": {
+      "title": {
+        "ru": "Шеф-повар"
+      },
+      "description": {
+        "ru": "Приготовить 5 разных блюд"
+      },
+      "reward": {
+        "coins": 100
+      },
+      "trigger": {
+        "actions": [
+          "cook_soup",
+          "fry_egg",
+          "bake_cookies"
+        ],
+        "target": 5,
+        "unique_actions": true
+      },
+      "sticker": {
+        "emoji": "👩‍🍳",
+        "image": "games/home_img/sticker_chef.png"
+      }
+    },
+    "gardener_pro": {
+      "title": {
+        "ru": "Опытный садовник"
+      },
+      "description": {
+        "ru": "Вырастить 10 растений"
+      },
+      "reward": {
+        "coins": 100
+      },
+      "trigger": {
+        "actions": [
+          "harvest"
+        ],
+        "target": 10
+      },
+      "sticker": {
+        "emoji": "🌱",
+        "image": "games/home_img/sticker_gardener.png"
+      }
+    },
+    "pet_lover": {
+      "title": {
+        "ru": "Любитель животных"
+      },
+      "description": {
+        "ru": "Выгулять питомца 10 раз"
+      },
+      "reward": {
+        "coins": 100
+      },
+      "trigger": {
+        "actions": [
+          "walk"
+        ],
+        "target": 10
+      },
+      "sticker": {
+        "emoji": "💚",
+        "image": "games/home_img/sticker_pet_lover.png"
+      }
+    }
+  },
+  "daily_tasks": [
+    {
+      "id": "make_bed_daily",
+      "title": {
+        "ru": "Заправить постель"
+      },
+      "description": {
+        "ru": "Заправить постель утром"
+      },
+      "reward": {
+        "coins": 5,
+        "order": 10
+      },
+      "actions": [
+        "make_bed"
+      ]
+    },
+    {
+      "id": "water_plants_daily",
+      "title": {
+        "ru": "Полить растения"
+      },
+      "description": {
+        "ru": "Полить все цветы в доме"
+      },
+      "reward": {
+        "coins": 10,
+        "care": 15
+      },
+      "actions": [
+        "water",
+        "water_bed"
+      ]
+    },
+    {
+      "id": "feed_pet_daily",
+      "title": {
+        "ru": "Покормить питомца"
+      },
+      "description": {
+        "ru": "Дать еду щенку"
+      },
+      "reward": {
+        "coins": 10,
+        "care": 20
+      },
+      "actions": [
+        "feed"
+      ]
+    },
+    {
+      "id": "wash_dishes_daily",
+      "title": {
+        "ru": "Помыть посуду"
+      },
+      "description": {
+        "ru": "Помыть посуду после еды"
+      },
+      "reward": {
+        "coins": 10,
+        "order": 15
+      },
+      "actions": [
+        "wash_dishes"
+      ]
+    },
+    {
+      "id": "brush_teeth_daily",
+      "title": {
+        "ru": "Чистить зубы"
+      },
+      "description": {
+        "ru": "Умыться и почистить зубы"
+      },
+      "reward": {
+        "coins": 5,
+        "hygiene": 25
+      },
+      "actions": [
+        "brush_teeth"
+      ]
+    },
+    {
+      "id": "tidy_toys_daily",
+      "title": {
+        "ru": "Убрать игрушки"
+      },
+      "description": {
+        "ru": "Сложить игрушки на место"
+      },
+      "reward": {
+        "coins": 5,
+        "order": 10
+      },
+      "actions": [
+        "tidy",
+        "tidy_toys"
+      ]
+    }
+  ],
+  "npc_requests": {
+    "feed_pet": {
+      "title": {
+        "ru": "Щенок голоден!"
+      },
+      "description": {
+        "ru": "Покормить щенка из миски"
+      },
+      "emoji": "🍖",
+      "item": "pet_bowl",
+      "action": "feed",
+      "reward": {
+        "coins": 10,
+        "care": 15
+      }
+    },
+    "water_pet": {
+      "title": {
+        "ru": "Щенок хочет пить!"
+      },
+      "description": {
+        "ru": "Налить воды в миску"
+      },
+      "emoji": "💧",
+      "item": "pet_bowl",
+      "action": "fill_water",
+      "reward": {
+        "coins": 5,
+        "care": 10
+      }
+    },
+    "play_pet": {
+      "title": {
+        "ru": "Щенок хочет играть!"
+      },
+      "description": {
+        "ru": "Поиграть с щенком в принеси"
+      },
+      "emoji": "🧸",
+      "item": "pet_dog",
+      "action": "play_fetch",
+      "reward": {
+        "coins": 8,
+        "joy": 15
+      }
+    }
+  },
+  "stickers": {
+    "daily_streak_7": {
+      "title": {
+        "ru": "Неделя заботы"
+      },
+      "description": {
+        "ru": "Выполнять дела дня 7 дней подряд"
+      },
+      "emoji": "📅✨",
+      "image": "games/home_img/sticker_streak_7.png"
+    },
+    "daily_streak_14": {
+      "title": {
+        "ru": "Две недели заботы"
+      },
+      "description": {
+        "ru": "Выполнять дела дня 14 дней подряд"
+      },
+      "emoji": "📅🌟",
+      "image": "games/home_img/sticker_streak_14.png"
+    }
+  },
+  "levels": {
+    "per_action": 5,
+    "thresholds": [
+      10,
+      25,
+      50,
+      75,
+      100
+    ],
+    "rewards": {
+      "1": {
+        "coins": 5
+      },
+      "2": {
+        "joy": 5
+      },
+      "3": {
+        "coins": 10
+      },
+      "4": {
+        "coins": 15
+      },
+      "5": {
+        "coins": 20
+      }
+    }
+  }
+}

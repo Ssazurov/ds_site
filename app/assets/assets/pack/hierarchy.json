@@ -1,0 +1,27 @@
+{
+ "folders": [
+  {
+   "id": "vremena_goda",
+   "title": "Времена года",
+   "parent": "g:describe"
+  },
+  {
+   "id": "domashnie_zhivotnye",
+   "title": "Домашние животные",
+   "parent": "g:vocab"
+  },
+  {
+   "id": "dikie_zhivotnye",
+   "title": "Дикие животные",
+   "parent": "g:vocab"
+  }
+ ],
+ "place": {
+  "story:seasons": "f:vremena_goda",
+  "vocab:domashnie_zhivotnye": "f:domashnie_zhivotnye",
+  "vocab:kto_lishniy_zhivotnye": "f:domashnie_zhivotnye",
+  "story:kto_chto_delaet": "g:sentences",
+  "vocab:dikie_zhivotnye_pokazhi_gde": "f:dikie_zhivotnye",
+  "vocab:kto_zdes_lishniy_pochemu_dikie_zhivotnye": "f:dikie_zhivotnye"
+ }
+}
