@@ -5,6 +5,10 @@
 //   --skip-export  не ходить в GAR, взять готовый data/export
 //   --dry-run      собрать и проверить, но не пушить
 //   --site-only    только ds_site (:3002); ds_site_next (Next-сборка и push) пропускается
+//   --pages-only   только страницы :3002, веб-приложение (app/) на сайте не меняется
+//   --app-only     только веб-приложение (app/), страницы не меняются
+//   --release-only только releases.json (сайт не скачивается заново); --no-next — без ds_site_next
+//   --plan         без сети: сколько файлов и байт уйдёт (вместе с --pages-only | --app-only)
 import { spawnSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
@@ -80,36 +84,10 @@ function nextReleaseBody() {
   return body;
 }
 
-function pushRelease(remote, dstRel, body) {
-  const soft = (key) => spawnSync("git", ["config", key], { encoding: "utf-8" }).stdout?.trim() ?? "";
-  const name = soft("user.name") || "ds-site-publisher";
-  const email = soft("user.email") || "noreply@users.noreply.github.com";
-  const tmp = mkdtempSync(path.join(os.tmpdir(), "ds-pages-rel-"));
-  try {
-    const c = spawnSync("git", ["clone", "-q", "--depth", "1", "-b", BRANCH, remote, tmp], { stdio: "inherit" });
-    if (c.status !== 0) throw new Error("ветка gh-pages не найдена: сначала полная публикация (npm run publish:pages)");
-    const git = (...a) => run("git", ["-C", tmp, ...a]);
-    const dst = path.join(tmp, dstRel);
-    if (existsSync(dst) && readFileSync(dst, "utf-8") === body) return console.log("releases.json без изменений, публикация пропущена");
-    writeFileSync(dst, body);
-    git("add", dstRel);
-    git("-c", `user.name=${name}`, "-c", `user.email=${email}`, "commit", "-q", "-m", `release ${new Date().toISOString()}`);
-    for (let i = 0; ; i++) {
-      const p = spawnSync("git", ["-C", tmp, "push", "origin", BRANCH], { stdio: "inherit" });
-      if (p.status === 0) break;
-      if (i >= 2) throw new Error("push gh-pages не удался");
-      git("pull", "--rebase", "origin", BRANCH);
-    }
-  } finally {
-    rmSync(tmp, { recursive: true, force: true });
-  }
-  console.log(`релиз опубликован: ${remote} (${dstRel})`);
-}
-
 function releaseOnly() {
-  pushRelease(NEXT_REMOTE, "data/releases.json", nextReleaseBody());
   const appRel = path.join(APP_SITE_DIR, "releases.json"); // :3002 — releases.json лежит в корне сайта
-  if (existsSync(appRel)) pushRelease(out("git", ["-C", ROOT, "remote", "get-url", "origin"]), "releases.json", readFileSync(appRel, "utf-8"));
+  if (!args.has("--no-next")) pushFile(NEXT_REMOTE, "data/releases.json", nextReleaseBody());
+  if (existsSync(appRel)) pushFile(originRemote(), "releases.json", readFileSync(appRel, "utf-8"));
   console.log("релиз опубликован (только releases.json)");
 }
 
@@ -141,17 +119,28 @@ function appSiteFilter(src) {
 const CACHE_DIR = path.resolve(ROOT, process.env.DS_PAGES_CACHE || ".pages-cache");
 const SQUASH_AFTER = Number(process.env.DS_PAGES_SQUASH || 30);
 
-function syncPush(dir, remote, filter, post) {
+const originRemote = () => process.env.DS_PAGES_REMOTE || out("git", ["-C", ROOT, "remote", "get-url", "origin"]);
+const cloneDir = (remote) => path.join(CACHE_DIR, remote.replace(/^.*github\.com[:/]/, "").replace(/\.git$/, "").replace(/^\/+/, "").replaceAll("/", "__"));
+const APP = "app"; // веб-приложение внутри сайта
+const appBaseOf = (remote) => "/" + remote.replace(/\.git$/, "").split("/").pop();
+
+// Заменить один файл в gh-pages: докачивается только разница.
+function pushFile(remote, rel, body) {
+  syncPush(null, remote, null, null, { only: rel, body });
+}
+
+function syncPush(dir, remote, filter, post, scope = {}) {
+  const partial = Boolean(scope.only || scope.area);
   // git config возвращает код 1, если ключ не задан (например в контейнере) — это не ошибка
   const soft = (key) => spawnSync("git", ["config", key], { encoding: "utf-8" }).stdout?.trim() ?? "";
   const name = soft("user.name") || "ds-site-publisher";
   const email = soft("user.email") || "noreply@users.noreply.github.com";
   const ident = ["-c", `user.name=${name}`, "-c", `user.email=${email}`];
-  const slug = remote.replace(/^.*github\.com[:/]/, "").replace(/\.git$/, "").replace("/", "__");
-  const clone = path.join(CACHE_DIR, slug);
+  const clone = cloneDir(remote);
+  const slug = path.basename(clone);
   const stage = mkdtempSync(path.join(os.tmpdir(), "ds-pages-"));
   try {
-    cpSync(dir, stage, { recursive: true, ...(filter ? { filter } : {}) });
+    if (dir) cpSync(dir, stage, { recursive: true, ...(filter ? { filter } : {}) });
     writeFileSync(path.join(stage, ".nojekyll"), "");
     if (post) post(stage);
 
@@ -170,10 +159,27 @@ function syncPush(dir, remote, filter, post) {
     } else {
       const f = spawnSync("git", ["-C", clone, "fetch", "-q", "origin", BRANCH], { stdio: "inherit" });
       if (f.status === 0) git("reset", "-q", "--hard", `origin/${BRANCH}`); // учесть то, что изменилось на GitHub (релизные коммиты)
+      else if (partial) throw new Error("нет связи с GitHub");
     }
 
-    for (const e of readdirSync(clone)) if (e !== ".git") rmSync(path.join(clone, e), { recursive: true, force: true });
-    cpSync(stage, clone, { recursive: true });
+    const wipe = (skip) => {
+      for (const e of readdirSync(clone)) if (e !== ".git" && e !== skip) rmSync(path.join(clone, e), { recursive: true, force: true });
+    };
+    if (partial && !existsSync(path.join(clone, "index.html"))) throw new Error("сайт ещё ни разу не публиковался целиком");
+    if (scope.only) {
+      mkdirSync(path.dirname(path.join(clone, scope.only)), { recursive: true });
+      writeFileSync(path.join(clone, scope.only), scope.body);
+    } else if (scope.area === "app") {
+      rmSync(path.join(clone, APP), { recursive: true, force: true });
+      cpSync(path.join(stage, APP), path.join(clone, APP), { recursive: true });
+    } else if (scope.area === "pages") {
+      wipe(APP);
+      rmSync(path.join(stage, APP), { recursive: true, force: true });
+      cpSync(stage, clone, { recursive: true });
+    } else {
+      wipe();
+      cpSync(stage, clone, { recursive: true });
+    }
     git("add", "-A");
     const links = out("git", ["-C", clone, "ls-files", "--stage"]).split("\n")
       .filter((l) => l.startsWith("160000 "));
@@ -193,6 +199,7 @@ function syncPush(dir, remote, filter, post) {
       git("gc", "-q", "--prune=now");
     } else {
       const p = spawnSync("git", ["-C", clone, "push", "origin", BRANCH], { stdio: "inherit" });
+      if (p.status !== 0 && partial) throw new Error("push отклонён или оборвался — повторите");
       if (p.status !== 0) {
         console.log("push отклонён (ветка на GitHub разошлась) — повтор с force");
         git("push", "--force", "origin", BRANCH);
@@ -232,9 +239,36 @@ function buildNext() {
   if (existsSync(dl)) for (const f of readdirSync(dl)) if (/\.apk$/i.test(f)) rmSync(path.join(dl, f), { force: true });
 }
 
+// Сколько уйдёт в сеть: сравнение с локальным клоном опубликованного сайта (без обращения к GitHub).
+function plan() {
+  const clone = cloneDir(originRemote());
+  const area = args.has("--app-only") ? "app" : "pages";
+  const base = appBaseOf(originRemote());
+  let files = 0, bytes = 0, removed = 0;
+  const inArea = (rel) => (rel.split(path.sep)[0] === APP) === (area === "app");
+  for (const f of walk(APP_SITE_DIR)) {
+    const rel = path.relative(APP_SITE_DIR, f);
+    if (!inArea(rel) || !appSiteFilter(f) || rel.split(path.sep).some((x) => x.includes("копия"))) continue;
+    let body = readFileSync(f);
+    if (rel === path.join(APP, "index.html")) body = Buffer.from(body.toString().replace('<base href="/app/">', `<base href="${base}/app/">`));
+    const old = path.join(clone, rel);
+    if (!existsSync(old) || !readFileSync(old).equals(body)) { files++; bytes += body.length; }
+  }
+  if (existsSync(clone)) {
+    for (const f of walk(clone)) {
+      const rel = path.relative(clone, f);
+      if (rel.split(path.sep)[0] === ".git" || rel === ".nojekyll" || !inArea(rel)) continue;
+      if (!existsSync(path.join(APP_SITE_DIR, rel))) removed++;
+    }
+  }
+  console.log(JSON.stringify({ area, files, bytes, removed }));
+}
+
 function main() {
+  if (args.has("--plan")) return plan();
   if (args.has("--release-only")) return releaseOnly();
-  const siteOnly = args.has("--site-only");
+  const area = args.has("--app-only") ? "app" : args.has("--pages-only") ? "pages" : undefined;
+  const siteOnly = args.has("--site-only") || Boolean(area);
   if (!siteOnly) buildNext();
   else console.log("--site-only: ds_site_next (сборка Next и push) пропущен");
 
@@ -250,16 +284,16 @@ function main() {
 
   // 2) :3002 (_ds_app_site) -> origin (ds_site)
   if (!existsSync(path.join(APP_SITE_DIR, "index.html"))) throw new Error(`Не найден _ds_app_site (${APP_SITE_DIR}); задайте DS_APP_SITE_DIR`);
-  const remote = out("git", ["-C", ROOT, "remote", "get-url", "origin"]);
+  const remote = originRemote();
   const repo = remote.replace(/^.*github\.com[:/]/, "").replace(/\.git$/, "");
   // web-приложение в _ds_app_site собрано под /app/; на Pages (ds_site) оно живёт в /<repo>/app/
-  const appBase = "/" + repo.split("/")[1];
+  const appBase = appBaseOf(remote);
   const fixAppBase = (tmp) => {
     const idx = path.join(tmp, "app", "index.html");
     if (existsSync(idx)) writeFileSync(idx, readFileSync(idx, "utf-8").replace('<base href="/app/">', `<base href="${appBase}/app/">`));
   };
-  syncPush(APP_SITE_DIR, remote, appSiteFilter, fixAppBase);
-  ensurePages(repo);
+  syncPush(APP_SITE_DIR, remote, appSiteFilter, fixAppBase, { area });
+  if (!area) ensurePages(repo);
   console.log(`опубликовано: ${pagesUrl(repo)}`);
 }
 
