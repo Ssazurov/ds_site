@@ -49,7 +49,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -90,7 +90,7 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -140,7 +140,7 @@
               ],
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -176,7 +176,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -223,7 +223,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -269,7 +269,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -320,7 +320,7 @@
                 "Нажми на подходящую картинку."
               ],
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "SD_LOGORITMIKA"
               ]
             },
@@ -363,7 +363,7 @@
                 "Нажми на подходящую картинку."
               ],
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "SD_SEEANDLEARN"
               ]
             }
@@ -415,7 +415,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -449,7 +449,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -482,7 +482,7 @@
                 "label": "Еда"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "SD_SEEANDLEARN"
               ],
               "order": 1
@@ -517,7 +517,7 @@
                 "label": "Животные"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "SD_SEEANDLEARN"
               ],
               "order": 2
@@ -596,7 +596,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -630,7 +630,7 @@
               },
               "refs": [
                 "SD_ZAPUSK2018",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -891,7 +891,7 @@
                 "Нажми на подходящую картинку."
               ],
               "refs": [
-                "ASD_NURIEVA",
+                "SD_NURIEVA2024",
                 "SD_GLOBAL_READING"
               ]
             },
@@ -937,7 +937,7 @@
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
-                "ASD_NURIEVA"
+                "SD_NURIEVA2024"
               ],
               "data_ref": {
                 "game": "phrase"
@@ -984,7 +984,7 @@
               "digitizable": "mid",
               "status": "needs_review",
               "refs": [
-                "ASD_NURIEVA",
+                "SD_NURIEVA2024",
                 "SD_GLOBAL_READING"
               ],
               "data_ref": {
@@ -1036,7 +1036,7 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA"
+                "SD_NURIEVA2024"
               ]
             },
             {
@@ -1127,7 +1127,7 @@
                 "SD_GLOBAL_READING",
                 "SD_RLI",
                 "SD_SEEANDLEARN",
-                "ASD_NURIEVA"
+                "SD_NURIEVA2024"
               ]
             },
             {
@@ -1200,8 +1200,8 @@
               ],
               "refs": [
                 "SD_GLOBAL_READING",
-                "SD_ZHIYANOVA2015",
-                "ASD_NURIEVA"
+                "SD_ZHIYANOVA2020",
+                "SD_NURIEVA2024"
               ],
               "order": 1
             }
@@ -1984,7 +1984,7 @@
                 "game": "build"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "SD_LOGORITMIKA"
               ],
               "order": 1
@@ -2015,7 +2015,7 @@
               "status": "needs_review",
               "refs": [
                 "SD_LOGORITMIKA",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ],
               "order": 2
             }
@@ -2460,7 +2460,7 @@
               },
               "refs": [
                 "ASD_SOCIAL_STORIES",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ],
               "order": 1
             },
@@ -2496,7 +2496,7 @@
               },
               "refs": [
                 "ASD_SOCIAL_STORIES",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ],
               "order": 2
             }
@@ -2597,7 +2597,7 @@
                 "game": "build"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "ASD_ESDM"
               ]
             },
@@ -2633,7 +2633,7 @@
                 "label": "Игрушки и игры"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "ASD_ESDM"
               ]
             },
@@ -2675,7 +2675,7 @@
               ],
               "refs": [
                 "ASD_TEACCH",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ],
               "order": 1
             }
@@ -2718,7 +2718,7 @@
                 "set": "wash_hands3"
               },
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "ASD_ESDM",
                 "ASD_TEACCH"
               ]
@@ -2750,7 +2750,7 @@
               "status": "later",
               "note": "требует аудио",
               "refs": [
-                "SD_ZHIYANOVA2015",
+                "SD_ZHIYANOVA2020",
                 "ASD_ESDM",
                 "ASD_MUSIC"
               ]
@@ -5504,7 +5504,7 @@
               ],
               "refs": [
                 "SD_GLOBAL_READING",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             },
             {
@@ -5544,7 +5544,7 @@
               ],
               "refs": [
                 "SD_GLOBAL_READING",
-                "SD_ZHIYANOVA2015"
+                "SD_ZHIYANOVA2020"
               ]
             }
           ]
@@ -6750,7 +6750,7 @@
     }
   ],
   "refs": {
-    "SD_ZHIYANOVA2015": "Малыш с синдромом Дауна",
+    "SD_ZHIYANOVA2020": "Малыш с синдромом Дауна",
     "SD_ZAPUSK2018": "Начинаем говорить: система формирования общения и речи",
     "SD_GLOBAL_READING": "Глобальное чтение",
     "SD_MAKATON": "Макатон (АДК) в России",
@@ -6773,7 +6773,7 @@
     "ASD_ESDM": "ESDM / Denver Model",
     "ASD_DIR": "DIR/Floortime",
     "ASD_SONRISE": "Son-Rise",
-    "ASD_NURIEVA": "Нуриева Л. Г. «Развитие речи у аутичных детей»",
+    "SD_NURIEVA2024": "Нуриева Л. Г. «Развитие речи у аутичных детей»",
     "ASD_NOVIKOVA_MFYA": "Новикова-Иванцова Т. Н. МФЯС «От шума к слову», «От слова к фразе»",
     "ASD_YANUSHKO": "Янушко Е. А. «Игры с аутичным ребёнком»",
     "SD_VOCAB": "Словарный запас: методика карточек",
