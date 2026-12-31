@@ -24,7 +24,7 @@ const NEXT_REPO = process.env.NEXT_PAGES_REPO || "Ssazurov/ds_site_next";
 const BASE_PATH = "/" + NEXT_REPO.split("/")[1];
 const NEXT_REMOTE = process.env.NEXT_PAGES_REMOTE || `https://github.com/${NEXT_REPO}.git`;
 const APP_SITE_DIR = path.resolve(process.env.DS_APP_SITE_DIR || path.join(ROOT, "..", "..", "_ds_app_site"));
-const APP_SITE_SKIP = new Set([".git", ".gitignore", ".pages-cache", "download", "_build", "_fix.sh"]); // APK, кэши и служебное — не в Pages
+const APP_SITE_SKIP = new Set([".git", ".gitignore", ".pages-cache", "download", "_build", "_fix.sh", "newyear"]); // APK, кэши, служебное, newyear (живёт на отдельном хостинге) — не в Pages
 const BRANCH = "gh-pages";
 
 function run(cmd, argv, opts = {}) {
