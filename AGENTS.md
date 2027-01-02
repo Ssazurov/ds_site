@@ -7,4 +7,4 @@ Old site / «Библиотека» = repo ds_site (`ds/ds_site`, github.io/ds_s
 - Header/footer: `_build/build.py`. SEO: `tools/seo.py` (meta/OG/canonical, sitemap.xml, robots.txt, og.png), base via env `SITE_BASE`.
 - Local: :3002 = container `deploy-ds-app-site-1` (main site), :3001 = `deploy-ds-site-1` (old site).
 - Don't rebuild site containers yourself: the owner rebuilds from Streamlit :8501, tab «пересборка». Only check what the ports serve.
-- Skill: `ds-site-edit` (build, SEO, PR, merge, check :3001/:3002). Newyear gift page `newyear/` (collage, coupon, cannon game, likes, rating): skill `newyear-page` (in ds repo).
+- Skill: `ds-site-edit` (build, SEO, PR, merge, check :3001/:3002). `newyear/` — отдельный проект (prod `https://newyear.worldsunpeople.ru/`, свой репо Ssazurov/newyear); в ds_app_site не трекается и на GitHub Pages не публикуется.

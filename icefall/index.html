@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#061225">
+<meta name="robots" content="noindex, nofollow">
+<title>Icefall — falling ice puzzle</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2v28M4 9l24 14M4 23L28 9' stroke='%23bfe8ff' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <header>
+    <h1>Icefall</h1>
+    <button id="pause" type="button" aria-label="Pause">❚❚</button>
+  </header>
+  <div id="game">
+    <aside class="left">
+      <div class="card"><h2>Hold</h2><canvas id="hold"></canvas></div>
+      <dl class="card stats">
+        <dt>Score</dt><dd id="score">0</dd>
+        <dt>Lines</dt><dd id="lines">0</dd>
+        <dt>Level</dt><dd id="level">1</dd>
+        <dt>Best</dt><dd id="best">0</dd>
+      </dl>
+    </aside>
+    <div id="well">
+      <canvas id="board" aria-label="Playing field"></canvas>
+      <div id="toast" aria-live="polite"></div>
+      <div id="overlay">
+        <h2 id="ov-title">Icefall</h2>
+        <p id="ov-text">Fill whole rows with falling ice. Every 10 lines the frost speeds up.</p>
+        <button id="start" type="button">Play</button>
+        <p class="keys">← → move · ↑ / X rotate · Z rotate back<br>↓ soft drop · Space hard drop · C hold · P pause</p>
+        <p class="touch">Tap the field to rotate, drag sideways to move, swipe down to drop.</p>
+      </div>
+    </div>
+    <aside class="right">
+      <div class="card"><h2>Next</h2><canvas id="next"></canvas></div>
+    </aside>
+  </div>
+  <nav id="pad" aria-label="Touch controls">
+    <button data-a="hold" type="button" aria-label="Hold">⇄</button>
+    <button data-a="left" type="button" aria-label="Move left">◀</button>
+    <button data-a="right" type="button" aria-label="Move right">▶</button>
+    <button data-a="rotate" type="button" aria-label="Rotate">⟳</button>
+    <button data-a="down" type="button" aria-label="Soft drop">▼</button>
+    <button data-a="drop" type="button" aria-label="Hard drop">⤓</button>
+  </nav>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
